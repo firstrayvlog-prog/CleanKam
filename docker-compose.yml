@@ -1,0 +1,53 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: cleankam
+      POSTGRES_PASSWORD: cleankam_dev
+      POSTGRES_DB: cleankam
+    ports:
+      - '5432:5432'
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - postgres
+    environment:
+      DATABASE_URL: postgresql://cleankam:cleankam_dev@postgres:5432/cleankam
+      NODE_ENV: development
+      PORT: 3000
+      JWT_ACCESS_SECRET: change_me_access_secret
+      JWT_REFRESH_SECRET: change_me_refresh_secret
+      MSG91_AUTH_KEY: ''
+      MSG91_TEMPLATE_ID: ''
+      MSG91_OTP_TEMPLATE_ID: ''
+      RAZORPAY_KEY_ID: ''
+      RAZORPAY_KEY_SECRET: ''
+    ports:
+      - '3000:3000'
+    volumes:
+      - ./backend/src:/app/src
+      - ./backend/prisma:/app/prisma
+
+  admin:
+    build:
+      context: ./admin
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      VITE_API_URL: http://localhost:3000/api
+    ports:
+      - '5173:5173'
+    volumes:
+      - ./admin/src:/app/src
+
+volumes:
+  pg_data:
