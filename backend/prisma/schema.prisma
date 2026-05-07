@@ -1,0 +1,163 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String
+  phone         String    @unique
+  email         String?   @unique
+  passwordHash  String?
+  ward          Int       // 1-4
+  address       String
+  houseNumber   String
+  isActive      Boolean   @default(true)
+  fcmToken      String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  subscriptions Subscription[]
+  payments      Payment[]
+  complaints    Complaint[]
+  ratings       Rating[]
+  notifications Notification[]
+  otps          OTP[]
+}
+
+model Admin {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         String   @default("admin") // admin, superadmin
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Plan {
+  id          String   @id @default(cuid())
+  name        String   // Monthly, Quarterly, Annual
+  duration    Int      // months
+  price       Decimal  @db.Decimal(10, 2)
+  description String?
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+
+  subscriptions Subscription[]
+}
+
+model Subscription {
+  id        String   @id @default(cuid())
+  userId    String
+  planId    String
+  startDate DateTime
+  endDate   DateTime
+  status    String   @default("active") // active, expired, cancelled
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+  plan Plan @relation(fields: [planId], references: [id])
+}
+
+model Schedule {
+  id        String   @id @default(cuid())
+  ward      Int      // 1-4
+  dayOfWeek Int      // 0=Sunday, 1=Monday, ... 6=Saturday
+  timeSlot  String   // "08:00-10:00"
+  isActive  Boolean  @default(true)
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+
+  pickups Pickup[]
+}
+
+model Pickup {
+  id            String    @id @default(cuid())
+  scheduleId    String
+  scheduledDate DateTime
+  status        String    @default("scheduled") // scheduled, completed, missed
+  notes         String?
+  completedAt   DateTime?
+  createdAt     DateTime  @default(now())
+
+  schedule Schedule @relation(fields: [scheduleId], references: [id])
+}
+
+model Payment {
+  id                String   @id @default(cuid())
+  userId            String
+  subscriptionId    String?
+  amount            Decimal  @db.Decimal(10, 2)
+  method            String   // upi, cash, qr
+  status            String   @default("pending") // pending, completed, failed
+  razorpayOrderId   String?
+  razorpayPaymentId String?
+  receiptNumber     String   @unique
+  month             Int?
+  year              Int?
+  recordedBy        String?  // admin id for cash payments
+  createdAt         DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+model Complaint {
+  id          String    @id @default(cuid())
+  userId      String
+  type        String    // missed_pickup, quality, staff_behavior, other
+  description String
+  ward        Int
+  status      String    @default("open") // open, in_progress, resolved
+  adminNote   String?
+  resolvedAt  DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+model Rating {
+  id        String   @id @default(cuid())
+  userId    String
+  score     Int      // 1-5
+  comment   String?
+  week      Int
+  year      Int
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+
+  @@unique([userId, week, year])
+}
+
+model Notification {
+  id     String   @id @default(cuid())
+  userId String?  // null = broadcast
+  ward   Int?     // null = all wards
+  title  String
+  body   String
+  type   String   // sms, push, both
+  sentAt DateTime @default(now())
+  isRead Boolean  @default(false)
+
+  user User? @relation(fields: [userId], references: [id])
+}
+
+model OTP {
+  id        String   @id @default(cuid())
+  userId    String?
+  phone     String
+  code      String
+  purpose   String   // login, register
+  expiresAt DateTime
+  isUsed    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id])
+}
