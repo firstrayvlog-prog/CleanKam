@@ -3,7 +3,7 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { useForm } from 'react-hook-form';
 import { Trash2, Eye, EyeOff } from 'lucide-react';
 import toast from 'react-hot-toast';
-import { useAuth } from '../store/authStore.js';
+import { useAuth } from '../store/authStore.jsx';
 import api from '../api/axios.js';
 
 export default function Login() {

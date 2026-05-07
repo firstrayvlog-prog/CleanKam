@@ -3,7 +3,7 @@ import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import App from './App.jsx';
-import { AuthProvider } from './store/authStore.js';
+import { AuthProvider } from './store/authStore.jsx';
 import './index.css';
 
 ReactDOM.createRoot(document.getElementById('root')).render(

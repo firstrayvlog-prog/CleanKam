@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { TOKEN_KEY } from '../store/authStore.js';
+import { TOKEN_KEY } from '../store/authStore.jsx';
 
 const baseURL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
 

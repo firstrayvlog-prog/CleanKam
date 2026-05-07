@@ -1,7 +1,7 @@
 import React from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { LogOut, User } from 'lucide-react';
-import { useAuth } from '../store/authStore.js';
+import { useAuth } from '../store/authStore.jsx';
 import toast from 'react-hot-toast';
 
 const pageTitles = {
