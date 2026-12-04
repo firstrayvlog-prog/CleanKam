@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+*.xcodeproj
+xcuserdata/
+DerivedData/
+Support/Info.plist
+Support/UPSCCompass.entitlements
+__pycache__/

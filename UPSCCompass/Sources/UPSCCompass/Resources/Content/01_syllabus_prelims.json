@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.syllabus.prelims",
+  "title": "Official syllabus — Preliminary Examination",
+  "description": "UPSC CSE Prelims syllabus (GS Paper I and CSAT), line by line, with plain-language explanations written for this app.",
+  "source": {
+    "title": "Civil Services Examination Notification — Appendix I: Scheme and Syllabus of Examination",
+    "publisher": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/examinations/active-exams",
+    "note": "Official wording transcribed from the syllabus text that has appeared, substantially unchanged, in recent annual CSE notifications. Punctuation lightly normalised. Explanations are editorial. Always check the current year's notification."
+  },
+  "papers": [
+    {
+      "id": "pre-gs1",
+      "stage": "prelims",
+      "code": "PRE-GS1",
+      "title": "General Studies Paper I",
+      "order": 10,
+      "marks": 200,
+      "durationHours": 2,
+      "isQualifying": false,
+      "officialPreamble": "Paper I — (200 marks) Duration: Two hours. Both the question papers in the Preliminary Examination will be of objective type (multiple choice questions).",
+      "plainSummary": "This is the screening paper that decides whether you reach Mains. It is 100 multiple-choice questions on seven broad areas. Its marks decide your Prelims rank, but Prelims marks are not added to your final score — they only get you through to Mains.",
+      "preparationApproach": "Build a base from NCERTs and one standard book per subject, then use Previous Year Questions to learn how UPSC asks. Wrong answers carry a penalty of one-third of the marks for that question, so practise judging when to attempt and when to leave a question. Current affairs from roughly the 12–18 months before the exam matter in almost every area.",
+      "qualifyingNote": "Not qualifying in nature: the merit list for Mains is drawn up from GS Paper I marks, provided you also clear the CSAT qualifying mark. Negative marking: one-third of the marks assigned to a question is deducted for each wrong answer.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "pre-gs1.main",
+          "title": "Syllabus of GS Paper I",
+          "topics": [
+            {
+              "id": "pre.gs1.current",
+              "officialText": "Current events of national and international importance.",
+              "plainExplanation": "Things that happened recently in India and the world and that matter for policy, governance, the economy, science or the environment. UPSC uses news as a doorway to test the concept behind it.",
+              "preparationFocus": "Follow one reliable daily newspaper and one monthly compilation. For each news item, ask: which syllabus area does this connect to, what is the underlying concept, and which institution, law or scheme is involved? Revise in monthly cycles rather than collecting endless material.",
+              "includes": [
+                "Government schemes, bills, Acts and reports in the news",
+                "Places in the news (map-based questions), international groupings and summits",
+                "Science and technology developments, space missions, diseases",
+                "Environment: species, protected areas, conventions and reports"
+              ],
+              "boundary": "‘Importance’ is the filter. Celebrity news, sports scores or political party controversies are rarely asked; the institutions, laws, places and concepts behind news are.",
+              "example": "If a new species of frog is discovered in the Western Ghats, the likely question is not about the frog's name alone but about the region, its biodiversity status or the IUCN category system.",
+              "keyTerms": [
+                { "term": "National and international importance", "meaning": "Events with consequences for India's governance, economy, security, environment or global relations — not local or trivial happenings." }
+              ],
+              "relatedNoteIds": []
+            },
+            {
+              "id": "pre.gs1.history",
+              "officialText": "History of India and Indian National Movement.",
+              "plainExplanation": "The whole sweep of Indian history — ancient, medieval and modern — plus the freedom struggle. In practice Prelims also asks a great deal of art and culture (temples, painting, music, dance, philosophy, literature) under this heading.",
+              "preparationFocus": "Modern India (roughly 1757–1947) and the National Movement usually give the most predictable returns; cover it thoroughly. For ancient and medieval India, focus on dynasties' administration and culture rather than memorising every battle. Make a separate art-and-culture revision list.",
+              "includes": [
+                "Ancient India: Harappan civilisation, Vedic age, Mauryas, Guptas, Sangam age, religious movements",
+                "Medieval India: Delhi Sultanate, Mughals, Vijayanagara, Bhakti and Sufi movements",
+                "Modern India: British expansion, socio-religious reform, 1857, Congress phases, Gandhian movements, constitutional developments",
+                "Indian art and culture: architecture, sculpture, painting, performing arts, literature"
+              ],
+              "boundary": "World history is not part of Prelims GS I wording; it appears in Mains GS I. Post-1947 history is mostly covered under polity and current events.",
+              "example": "A typical modern-history question may ask which statement about a committee, session of Congress or reform organisation is correct — testing precise but standard facts.",
+              "keyTerms": [
+                { "term": "Indian National Movement", "meaning": "The organised struggle for self-rule and independence from British rule, from early associations and the Indian National Congress (1885) through to 1947." }
+              ],
+              "relatedNoteIds": ["note-art-temple-architecture"]
+            },
+            {
+              "id": "pre.gs1.geography",
+              "officialText": "Indian and World Geography — Physical, Social, Economic Geography of India and the World.",
+              "plainExplanation": "How the Earth works (landforms, climate, oceans), where people live and why (population, settlement), and where economic activity happens (resources, agriculture, industry) — for both India and the world.",
+              "preparationFocus": "Start with NCERT Class XI (Fundamentals of Physical Geography; India: Physical Environment) and Class XII human geography books, then practise with an atlas every week. Many questions are map-based: rivers, straits, mountain passes, countries bordering a sea.",
+              "includes": [
+                "Geomorphology, climatology, oceanography, biogeography",
+                "Indian physiography, drainage, monsoon, soils, natural vegetation",
+                "Population, migration, urbanisation",
+                "Distribution of minerals, energy resources, crops and industries"
+              ],
+              "boundary": "Advanced technical geography (map projections in depth, quantitative methods) belongs to the optional subject, not GS.",
+              "example": "Questions may ask you to arrange rivers from north to south, or identify which factor explains a particular climate pattern.",
+              "keyTerms": [
+                { "term": "Physical geography", "meaning": "Natural features and processes: landforms, climate, water bodies, soils and vegetation." },
+                { "term": "Social geography", "meaning": "The spatial patterns of human societies: population, settlements, languages, religions, migration." },
+                { "term": "Economic geography", "meaning": "Where resources, farming, industries and trade are located, and why." }
+              ],
+              "relatedNoteIds": ["note-geo-interior-earth", "note-geo-indian-monsoon"]
+            },
+            {
+              "id": "pre.gs1.polity",
+              "officialText": "Indian Polity and Governance — Constitution, Political System, Panchayati Raj, Public Policy, Rights Issues, etc.",
+              "plainExplanation": "How India is governed: what the Constitution says, how Parliament, the executive and courts work, how local government works, how policies are made, and how citizens' rights are protected.",
+              "preparationFocus": "Read the Constitution's structure thoroughly — Preamble, Fundamental Rights, Directive Principles, Union and State government, judiciary, constitutional bodies, emergency provisions and amendment. Connect each article to recent judgments and bills in the news. ‘Etc.’ means the list is not exhaustive.",
+              "includes": [
+                "Preamble, Fundamental Rights and Duties, Directive Principles",
+                "Parliament, President, Prime Minister, Governor, State legislatures",
+                "Supreme Court, High Courts, judicial review",
+                "73rd and 74th Amendments: Panchayats and Municipalities",
+                "Constitutional, statutory and regulatory bodies; rights-related laws"
+              ],
+              "boundary": "Prelims tests factual and conceptual understanding (which body, which article, which power). Opinion-based evaluation is for Mains GS II.",
+              "example": "A question may test whether a power belongs to the President alone or is exercised on the advice of the Council of Ministers.",
+              "keyTerms": [
+                { "term": "Panchayati Raj", "meaning": "The system of rural local self-government given constitutional status by the 73rd Amendment (1992)." },
+                { "term": "Public policy", "meaning": "What the government decides to do (or not do) about a problem, and how it designs and implements that decision." },
+                { "term": "Rights issues", "meaning": "Questions about civil, political, social and economic rights — their scope, limits and protection by courts and commissions." }
+              ],
+              "relatedNoteIds": ["note-polity-constitution-why-how", "note-polity-fundamental-rights", "note-polity-federalism"]
+            },
+            {
+              "id": "pre.gs1.economy",
+              "officialText": "Economic and Social Development — Sustainable Development, Poverty, Inclusion, Demographics, Social Sector Initiatives, etc.",
+              "plainExplanation": "How India's economy grows and whether that growth reaches everyone. It covers basic macroeconomics (GDP, inflation, money, banking, budget, trade) as well as poverty, jobs, population and government programmes for health, education and welfare.",
+              "preparationFocus": "Get the basic concepts clear from NCERT Class XI–XII economics, then follow the Economic Survey and Union Budget at the level of concepts and major numbers. Learn what institutions like the RBI, SEBI and NITI Aayog do. Prelims economy questions are often conceptual: what happens to X if Y changes?",
+              "includes": [
+                "National income, inflation, monetary and fiscal policy",
+                "Banking, financial markets, external sector",
+                "Poverty and inequality measures, employment",
+                "Demographic trends, Sustainable Development Goals",
+                "Major social sector schemes"
+              ],
+              "boundary": "Advanced economic theory and econometrics are not needed. Scheme details matter at the level of objective, ministry and target group, not every budget number.",
+              "example": "A question might ask which tool the RBI uses to absorb excess liquidity, or what ‘inclusion’ means in financial inclusion.",
+              "keyTerms": [
+                { "term": "Sustainable development", "meaning": "Development that meets present needs without compromising future generations' ability to meet theirs." },
+                { "term": "Inclusion", "meaning": "Ensuring that groups often left out — the poor, women, marginalised communities, rural areas — share in growth and services." },
+                { "term": "Demographics", "meaning": "The size, structure and change of a population: age, sex ratio, birth and death rates, migration." }
+              ],
+              "relatedNoteIds": ["note-eco-national-income", "note-eco-money-banking"]
+            },
+            {
+              "id": "pre.gs1.environment",
+              "officialText": "General issues on Environmental Ecology, Bio-diversity and Climate Change — that do not require subject specialization.",
+              "plainExplanation": "Basic ecology (ecosystems, food chains, nutrient cycles), the variety of life and how it is protected, and the causes, effects and global response to climate change — at the level an informed citizen should know.",
+              "preparationFocus": "This area has become one of the largest in Prelims. Use NCERT Class XII Biology ecology chapters for concepts, then add protected areas, species and their status, environmental laws and international agreements from current affairs.",
+              "includes": [
+                "Ecosystem structure and function, ecological succession",
+                "Biodiversity, hotspots, protected areas, endangered species",
+                "Pollution and environmental laws in India",
+                "Climate change science, UNFCCC, Paris Agreement and other conventions"
+              ],
+              "boundary": "‘Do not require subject specialization’ means you are not expected to know technical ecology like a botany graduate — but you are expected to know general concepts and well-publicised facts precisely.",
+              "example": "A question might ask which pair of national park and state is correctly matched, or what ‘carbon sequestration’ means.",
+              "keyTerms": [
+                { "term": "Ecology", "meaning": "The study of how living things interact with each other and with their environment." },
+                { "term": "Biodiversity", "meaning": "The variety of life at three levels: genes, species and ecosystems." },
+                { "term": "Subject specialization", "meaning": "Degree-level technical knowledge. Not required here." }
+              ],
+              "relatedNoteIds": ["note-env-ecosystem", "note-env-biodiversity"]
+            },
+            {
+              "id": "pre.gs1.science",
+              "officialText": "General Science.",
+              "plainExplanation": "Basic physics, chemistry and biology, plus science and technology in everyday life — health, diseases, nutrition, space, defence technology, computers and biotechnology.",
+              "preparationFocus": "Revise NCERT Science Classes VI–X for fundamentals, with extra attention to biology (human body, diseases, nutrition). Then follow science and technology news and understand the basic principle behind each development.",
+              "includes": [
+                "Human biology, diseases, vaccines, nutrition",
+                "Everyday physics and chemistry",
+                "Space, defence, IT, biotechnology and nanotechnology in the news"
+              ],
+              "boundary": "No numerical problem-solving or advanced theory. The focus is understanding and application.",
+              "example": "A question may ask what a particular vaccine platform (e.g. mRNA) does, or why a particular material is used in a technology.",
+              "keyTerms": [
+                { "term": "General Science", "meaning": "School-level science and its applications that an educated person should understand." }
+              ],
+              "relatedNoteIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pre-csat",
+      "stage": "prelims",
+      "code": "PRE-CSAT",
+      "title": "General Studies Paper II (CSAT)",
+      "order": 20,
+      "marks": 200,
+      "durationHours": 2,
+      "isQualifying": true,
+      "officialPreamble": "Paper II — (200 marks) Duration: Two hours. The Paper-II of the Civil Services (Preliminary) Examination will be a qualifying paper with minimum qualifying marks fixed at 33%.",
+      "plainSummary": "The Civil Services Aptitude Test checks reading comprehension, reasoning and basic maths. You must score at least 33% (66 of 200) for your GS Paper I to be evaluated — but beyond that, CSAT marks do not affect your rank.",
+      "preparationApproach": "Take a timed diagnostic test early. If you comfortably score well above 33%, a few weeks of practice before the exam may be enough; if not, practise regularly from the start, especially maths and comprehension. Many strong candidates have failed Prelims only because of CSAT, so don't neglect it.",
+      "qualifyingNote": "Qualifying paper: minimum 33%. Questions are objective type; negative marking applies as stated in the notification.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "pre-csat.main",
+          "title": "Syllabus of CSAT",
+          "topics": [
+            {
+              "id": "pre.csat.comprehension",
+              "officialText": "Comprehension.",
+              "plainExplanation": "Reading a passage and answering questions about its meaning, main idea, assumptions or the conclusion it supports.",
+              "preparationFocus": "Practise passages under time. Learn to separate what the passage actually says from what you already believe; the correct answer must be supported by the text.",
+              "includes": ["Main idea and central theme", "Inference and assumption questions", "Author's tone and purpose"],
+              "boundary": "No outside knowledge is required; using it can mislead you.",
+              "keyTerms": [{ "term": "Inference", "meaning": "A conclusion that follows logically from the passage even if not stated in so many words." }]
+            },
+            {
+              "id": "pre.csat.interpersonal",
+              "officialText": "Interpersonal skills including communication skills.",
+              "plainExplanation": "Understanding how to communicate and work well with people — listening, conveying ideas clearly, resolving disagreement.",
+              "preparationFocus": "Questions in this area are now rare and usually framed as passages or situations. Comprehension practice covers most of it.",
+              "keyTerms": [{ "term": "Interpersonal skills", "meaning": "Skills used in dealing with other people: communication, empathy, cooperation, negotiation." }]
+            },
+            {
+              "id": "pre.csat.logical",
+              "officialText": "Logical reasoning and analytical ability.",
+              "plainExplanation": "Drawing valid conclusions from given statements: syllogisms, statement–assumption, cause–effect, arrangements, puzzles and coding.",
+              "preparationFocus": "Learn the standard question types and a method for each. Puzzles reward drawing a quick table or diagram.",
+              "includes": ["Syllogisms and statement–conclusion", "Seating and ordering arrangements", "Blood relations, direction sense, coding–decoding"],
+              "keyTerms": [{ "term": "Analytical ability", "meaning": "Breaking a problem into parts and examining how they relate." }]
+            },
+            {
+              "id": "pre.csat.decision",
+              "officialText": "Decision making and problem solving.",
+              "plainExplanation": "Choosing the best course of action in a given situation, often an administrative one.",
+              "preparationFocus": "Direct questions of this kind have been uncommon in recent papers, but the skill underpins comprehension and reasoning. Practise a few situational questions, choosing options that are lawful, fair and practical.",
+              "keyTerms": [{ "term": "Problem solving", "meaning": "Identifying what the problem really is, considering options and choosing a workable solution." }]
+            },
+            {
+              "id": "pre.csat.gma",
+              "officialText": "General mental ability.",
+              "plainExplanation": "Mixed reasoning and number puzzles — series, patterns, clocks and calendars, simple counting problems.",
+              "preparationFocus": "Practise variety. Many questions are solvable in under a minute once you recognise the pattern; skip the ones that are not.",
+              "keyTerms": [{ "term": "General mental ability", "meaning": "Everyday reasoning with numbers, patterns and logic, without specialised knowledge." }]
+            },
+            {
+              "id": "pre.csat.numeracy",
+              "officialText": "Basic numeracy (numbers and their relations, orders of magnitude, etc.) (Class X level).",
+              "plainExplanation": "School mathematics up to Class X: arithmetic, percentages, ratios, averages, time–speed–distance, simple algebra and number properties.",
+              "preparationFocus": "Revise NCERT maths up to Class X if you are out of practice, then practise PYQ-type problems. Speed comes from clean basics, not tricks.",
+              "includes": ["Number system, divisibility, LCM/HCF", "Percentages, profit and loss, interest", "Ratio, averages, mixtures", "Time and work, time–speed–distance"],
+              "boundary": "‘Class X level’ sets the ceiling on concepts, though questions can still be tricky.",
+              "keyTerms": [{ "term": "Orders of magnitude", "meaning": "Approximate size in powers of ten — useful for quick estimation." }]
+            },
+            {
+              "id": "pre.csat.di",
+              "officialText": "Data interpretation (charts, graphs, tables, data sufficiency etc.) (Class X level).",
+              "plainExplanation": "Reading information from tables and graphs and doing simple calculations with it; deciding whether given data is enough to answer a question.",
+              "preparationFocus": "Practise reading the question first, then finding only the data you need. Learn the data-sufficiency format.",
+              "keyTerms": [{ "term": "Data sufficiency", "meaning": "A question type asking whether the statements provided are enough to answer the question — not to find the answer itself." }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

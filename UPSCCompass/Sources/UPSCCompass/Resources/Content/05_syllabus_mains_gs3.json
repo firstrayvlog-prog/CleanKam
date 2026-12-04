@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.syllabus.mains-gs3",
+  "title": "Official syllabus — Mains GS Paper III",
+  "description": "Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management.",
+  "source": {
+    "title": "Civil Services Examination Notification — Appendix I: Scheme and Syllabus of Examination",
+    "publisher": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/examinations/active-exams",
+    "note": "Official wording transcribed from recent CSE notifications; explanations are editorial."
+  },
+  "papers": [
+    {
+      "id": "mains-gs3",
+      "stage": "mains",
+      "code": "MAINS-GS3",
+      "title": "General Studies III",
+      "order": 70,
+      "marks": 250,
+      "durationHours": 3,
+      "isQualifying": false,
+      "officialPreamble": "General Studies-III: Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management.",
+      "plainSummary": "Descriptive answers on the Indian economy and agriculture, infrastructure, science and technology, environment, internal security and disasters. It rewards analysis supported by data and examples.",
+      "preparationApproach": "Use the Economic Survey and Budget for economy; government reports for agriculture, environment and security. Practise structuring answers: issue → causes → effects → way forward. Keep a few recent numbers per topic, each with its source.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "mains-gs3.economy",
+          "title": "Economy",
+          "topics": [
+            {
+              "id": "mains.gs3.planning",
+              "officialText": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+              "plainExplanation": "How India plans its economic development, raises money to fund it, grows, and creates jobs — and the difference between growth (more output) and development (better lives).",
+              "preparationFocus": "Cover the shift from Planning Commission to NITI Aayog, tax and non-tax revenue, savings and investment, and employment trends from named labour surveys.",
+              "keyTerms": [
+                { "term": "Mobilization of resources", "meaning": "Raising funds for development through taxes, borrowing, savings and investment." },
+                { "term": "Growth vs development", "meaning": "Growth is an increase in output (GDP); development includes health, education, equity and well-being." }
+              ],
+              "relatedNoteIds": ["note-eco-national-income"]
+            },
+            {
+              "id": "mains.gs3.inclusive",
+              "officialText": "Inclusive growth and issues arising from it.",
+              "plainExplanation": "Growth that benefits all sections of society, and the problems in achieving it — inequality, regional imbalance, jobless growth.",
+              "preparationFocus": "Use financial inclusion, regional disparity and gender gaps as dimensions.",
+              "keyTerms": [{ "term": "Inclusive growth", "meaning": "Growth with broad-based opportunities and fair sharing of benefits." }]
+            },
+            {
+              "id": "mains.gs3.budgeting",
+              "officialText": "Government Budgeting.",
+              "plainExplanation": "How the government plans its income and spending every year, and concepts like fiscal deficit and the different budget types.",
+              "preparationFocus": "Know budget components, deficits, FRBM framework, outcome and gender budgeting.",
+              "keyTerms": [{ "term": "Fiscal deficit", "meaning": "Total government expenditure minus total receipts excluding borrowing — roughly, how much the government must borrow." }]
+            },
+            {
+              "id": "mains.gs3.agri.crops",
+              "officialText": "Major crops — cropping patterns in various parts of the country, different types of irrigation and irrigation systems, storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+              "plainExplanation": "Which crops grow where and why; how farms are irrigated; how produce is stored, moved and sold; the problems farmers face; and how digital technology can help them.",
+              "preparationFocus": "Combine geography (crops, irrigation) with economics (APMC markets, warehousing, e-NAM). Use examples of digital tools for advisories, prices and payments.",
+              "keyTerms": [{ "term": "Cropping pattern", "meaning": "The proportion of land under different crops at a point in time, and how it changes." }]
+            },
+            {
+              "id": "mains.gs3.agri.subsidies",
+              "officialText": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System — objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+              "plainExplanation": "Government support to farmers (cash, cheap inputs, guaranteed prices), the ration system and its reform, food stock management, mission-mode technology programmes, and the economics of livestock.",
+              "preparationFocus": "Evaluate trade-offs: fiscal cost vs farmer welfare; MSP's effects on cropping patterns; PDS leakages and reforms like One Nation One Ration Card.",
+              "keyTerms": [
+                { "term": "Minimum Support Price", "meaning": "A price announced by the government at which it is willing to buy certain crops, to protect farmers from price falls." },
+                { "term": "Buffer stock", "meaning": "Food grains held by the government to stabilise supply and prices and ensure food security." }
+              ]
+            },
+            {
+              "id": "mains.gs3.agri.foodprocessing",
+              "officialText": "Food processing and related industries in India — scope and significance, location, upstream and downstream requirements, supply chain management.",
+              "plainExplanation": "Turning farm produce into processed food: why it matters, where such industries are set up, what they need before (raw materials) and after (packaging, markets), and how supply chains work.",
+              "preparationFocus": "Explain links to farm incomes, wastage reduction, jobs and exports. ‘Upstream’ means the supply side; ‘downstream’ means distribution and sale.",
+              "keyTerms": [{ "term": "Upstream / downstream", "meaning": "Upstream: inputs and supply; downstream: processing, distribution and markets after production." }]
+            },
+            {
+              "id": "mains.gs3.landreforms",
+              "officialText": "Land reforms in India.",
+              "plainExplanation": "Changes to who owns and controls land: abolishing intermediaries, tenancy reform, land ceilings, consolidation, and modern land-record digitisation.",
+              "preparationFocus": "Assess success and limits, then connect to current issues like land titling and leasing."
+            },
+            {
+              "id": "mains.gs3.liberalization",
+              "officialText": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+              "plainExplanation": "How the 1991 reforms and later policy changes affected growth, industry and jobs.",
+              "preparationFocus": "Compare pre- and post-1991 industrial policy; cover manufacturing initiatives and their outcomes.",
+              "keyTerms": [{ "term": "Liberalization", "meaning": "Reducing government controls on the economy, such as licensing and trade barriers." }]
+            },
+            {
+              "id": "mains.gs3.infrastructure",
+              "officialText": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+              "plainExplanation": "The physical systems the economy runs on, their state in India, and how to build and finance them.",
+              "preparationFocus": "Pick major themes: energy transition, logistics costs, port-led development, railway modernisation."
+            },
+            {
+              "id": "mains.gs3.investment",
+              "officialText": "Investment models.",
+              "plainExplanation": "Different ways of financing projects, especially infrastructure — public funding, public-private partnerships (BOT, HAM etc.), and asset monetisation.",
+              "preparationFocus": "Know the main PPP models and their risk-sharing, with examples.",
+              "keyTerms": [{ "term": "PPP", "meaning": "Public-private partnership: government and private firms share investment, risk and returns in a project." }]
+            }
+          ]
+        },
+        {
+          "id": "mains-gs3.science",
+          "title": "Science and technology",
+          "topics": [
+            {
+              "id": "mains.gs3.st.everyday",
+              "officialText": "Science and Technology — developments and their applications and effects in everyday life.",
+              "plainExplanation": "New scientific and technological developments and how they change daily life.",
+              "preparationFocus": "Explain a technology simply, then its applications, benefits, risks and policy issues."
+            },
+            {
+              "id": "mains.gs3.st.indians",
+              "officialText": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+              "plainExplanation": "Contributions by Indian scientists and institutions, and building technology in India instead of importing it.",
+              "preparationFocus": "Use examples from space, defence, vaccines, digital public infrastructure.",
+              "keyTerms": [{ "term": "Indigenization", "meaning": "Developing and manufacturing technology within the country." }]
+            },
+            {
+              "id": "mains.gs3.st.awareness",
+              "officialText": "Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.",
+              "plainExplanation": "General understanding of key technology fields and the legal protection of inventions and creative work.",
+              "preparationFocus": "‘Awareness’ means conceptual understanding, not technical depth. Cover patents, compulsory licensing and IP debates (e.g. medicines).",
+              "keyTerms": [{ "term": "Intellectual property rights", "meaning": "Legal rights over creations of the mind — patents, copyrights, trademarks, geographical indications." }]
+            }
+          ]
+        },
+        {
+          "id": "mains-gs3.environment",
+          "title": "Environment and disaster management",
+          "topics": [
+            {
+              "id": "mains.gs3.environment",
+              "officialText": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+              "plainExplanation": "Protecting nature; air, water and soil pollution and land degradation; and assessing a project's environmental effects before approving it.",
+              "preparationFocus": "Use laws, institutions and recent cases. Explain the EIA process and its criticisms.",
+              "keyTerms": [{ "term": "Environmental impact assessment", "meaning": "A study of a proposed project's likely environmental effects, used to decide whether and how it can go ahead." }],
+              "relatedNoteIds": ["note-env-ecosystem", "note-env-biodiversity"]
+            },
+            {
+              "id": "mains.gs3.disaster",
+              "officialText": "Disaster and disaster management.",
+              "plainExplanation": "Natural and human-made disasters, and how to prepare for, respond to and recover from them.",
+              "preparationFocus": "Know the Disaster Management Act 2005, NDMA and state bodies, and the Sendai Framework. Use case studies of floods, cyclones, heatwaves and landslides.",
+              "keyTerms": [{ "term": "Disaster risk reduction", "meaning": "Reducing hazards, exposure and vulnerability before a disaster happens." }]
+            }
+          ]
+        },
+        {
+          "id": "mains-gs3.security",
+          "title": "Internal security",
+          "topics": [
+            {
+              "id": "mains.gs3.extremism",
+              "officialText": "Linkages between development and spread of extremism.",
+              "plainExplanation": "How lack of development, exclusion and poor governance can feed extremism (such as Left-Wing Extremism), and how development can reduce it.",
+              "preparationFocus": "Discuss root causes, the two-pronged approach of security and development, and the role of rights and local governance."
+            },
+            {
+              "id": "mains.gs3.external",
+              "officialText": "Role of external state and non-state actors in creating challenges to internal security.",
+              "plainExplanation": "How foreign governments and groups — terrorist outfits, smugglers, networks abroad — create security problems inside India.",
+              "preparationFocus": "Use examples of cross-border terrorism, narcotics and arms trafficking.",
+              "keyTerms": [{ "term": "Non-state actors", "meaning": "Groups that are not governments, such as terrorist organisations or criminal networks." }]
+            },
+            {
+              "id": "mains.gs3.cyber",
+              "officialText": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+              "plainExplanation": "Threats through communication networks and social media (misinformation, radicalisation), basic cyber security, and how illegal money is disguised and how that is stopped.",
+              "preparationFocus": "Cover cyber attacks on critical infrastructure, CERT-In, data protection, misinformation, and the anti-money-laundering framework.",
+              "keyTerms": [{ "term": "Money laundering", "meaning": "Making illegally obtained money appear legitimate." }]
+            },
+            {
+              "id": "mains.gs3.border",
+              "officialText": "Security challenges and their management in border areas — linkages of organized crime with terrorism.",
+              "plainExplanation": "Problems along India's land and sea borders — infiltration, smuggling, trafficking — and how organised crime and terrorism support each other.",
+              "preparationFocus": "Treat each border separately (Pakistan, China, Nepal, Bangladesh, Myanmar, coastline) and cover border management measures."
+            },
+            {
+              "id": "mains.gs3.forces",
+              "officialText": "Various Security forces and agencies and their mandate.",
+              "plainExplanation": "India's security forces and agencies — central armed police forces, intelligence and investigation agencies — and what each is responsible for.",
+              "preparationFocus": "Know who does what, and debates on coordination and modernisation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

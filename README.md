@@ -8,7 +8,8 @@ A full-stack trash collection service management platform for Kamalanagar town, 
 CleanKam/
 ├── backend/     Node.js + Express + PostgreSQL + Prisma ORM
 ├── admin/       React + Vite + Tailwind CSS (web dashboard)
-└── mobile/      React Native + Expo (subscriber app)
+├── mobile/      React Native + Expo (subscriber app)
+└── UPSCCompass/ Separate project: native macOS (SwiftUI) study app for UPSC CSE — see UPSCCompass/README.md
 ```
 
 ---

@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.practice.generated",
+  "title": "Generated practice questions",
+  "description": "Original questions written for this app in UPSC style. They are NOT Previous Year Questions and are never counted as PYQs.",
+  "source": {
+    "title": "Written for UPSC Compass",
+    "note": "Original practice material. Answer keys and explanations are the app's own and were checked against the sources named in each explanation (Constitution of India, NCERT textbooks)."
+  },
+  "questions": [
+    {
+      "id": "gen-pre-polity-001", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Polity", "topicIds": ["pre.gs1.polity", "mains.gs2.constitution"],
+      "text": "During a proclamation of national emergency, the enforcement of which of the following Fundamental Rights cannot be suspended?",
+      "options": ["(a) Articles 19 and 21", "(b) Articles 20 and 21", "(c) Articles 14 and 19", "(d) Articles 21 and 32"],
+      "correctOptionIndex": 1,
+      "explanation": "After the 44th Amendment (1978), Article 359 does not permit the suspension of the right to move courts for the enforcement of Articles 20 (protection in respect of conviction for offences) and 21 (life and personal liberty). Article 19 freedoms are suspended automatically under Article 358 when an emergency is declared on grounds of war or external aggression.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["emergency", "fundamental rights"]
+    },
+    {
+      "id": "gen-pre-polity-002", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Polity", "topicIds": ["pre.gs1.polity", "mains.gs2.federalism"],
+      "text": "In India, the power to make laws on matters not enumerated in any of the three lists of the Seventh Schedule rests with:",
+      "options": ["(a) State Legislatures", "(b) Parliament", "(c) Parliament and State Legislatures concurrently", "(d) The President, by ordinance"],
+      "correctOptionIndex": 1,
+      "explanation": "Article 248 vests residuary powers of legislation in Parliament; Entry 97 of the Union List covers any other matter not enumerated in the State or Concurrent Lists.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["federalism"]
+    },
+    {
+      "id": "gen-pre-polity-003", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Polity", "topicIds": ["pre.gs1.polity", "mains.gs2.constitution"],
+      "text": "Consider the following statements:\n1. Members of the Constituent Assembly were directly elected on the basis of universal adult franchise.\n2. The Constitution of India came into force on 26 January 1950.\nWhich of the statements given above is/are correct?",
+      "options": ["(a) 1 only", "(b) 2 only", "(c) Both 1 and 2", "(d) Neither 1 nor 2"],
+      "correctOptionIndex": 1,
+      "explanation": "Statement 1 is incorrect: members were elected indirectly by the Provincial Legislative Assemblies under the Cabinet Mission scheme of 1946. Statement 2 is correct: the Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["constituent assembly"]
+    },
+    {
+      "id": "gen-pre-polity-004", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Polity", "topicIds": ["pre.gs1.polity"],
+      "text": "Which writ is issued by a court to examine whether a person has been lawfully detained?",
+      "options": ["(a) Mandamus", "(b) Certiorari", "(c) Habeas corpus", "(d) Quo warranto"],
+      "correctOptionIndex": 2,
+      "explanation": "Habeas corpus (‘you may have the body’) requires the detaining authority to produce the person before the court so the legality of the detention can be examined. Mandamus commands performance of a public duty; certiorari quashes orders of lower courts or tribunals; quo warranto questions a person's right to hold a public office.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["writs"]
+    },
+    {
+      "id": "gen-pre-polity-005", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Polity", "topicIds": ["pre.gs1.polity", "mains.gs2.federalism"],
+      "text": "The Goods and Services Tax Council derives its constitutional basis from:",
+      "options": ["(a) Article 263", "(b) Article 280", "(c) Article 279A", "(d) Article 300A"],
+      "correctOptionIndex": 2,
+      "explanation": "Article 279A, inserted by the Constitution (One Hundred and First Amendment) Act, 2016, provides for the GST Council. Article 263 concerns the Inter-State Council, Article 280 the Finance Commission, and Article 300A the right to property.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["GST", "federalism"]
+    },
+    {
+      "id": "gen-pre-eco-001", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Economy", "topicIds": ["pre.gs1.economy", "mains.gs3.planning"],
+      "text": "Which one of the following is NOT included in the calculation of a country's Gross Domestic Product?",
+      "options": ["(a) Value of new cars manufactured during the year", "(b) Pension paid to retired government employees", "(c) Fees earned by doctors for services provided", "(d) Construction of new houses"],
+      "correctOptionIndex": 1,
+      "explanation": "A pension is a transfer payment: no good or service is produced in return during the year, so it is not part of GDP. The others are production of final goods or services.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["national income"]
+    },
+    {
+      "id": "gen-pre-eco-002", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Economy", "topicIds": ["pre.gs1.economy"],
+      "text": "If the Reserve Bank of India buys government securities in the open market, the most likely immediate effect is:",
+      "options": ["(a) A decrease in liquidity in the banking system", "(b) An increase in liquidity in the banking system", "(c) An increase in the Cash Reserve Ratio", "(d) No change in money supply"],
+      "correctOptionIndex": 1,
+      "explanation": "When the RBI buys securities, it pays banks and the public with newly created reserves, injecting liquidity. Selling securities does the opposite. OMOs do not change the CRR, which is a separate tool.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["monetary policy"]
+    },
+    {
+      "id": "gen-pre-eco-003", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Economy", "topicIds": ["pre.gs1.economy"],
+      "text": "Net Domestic Product (NDP) is equal to:",
+      "options": ["(a) GDP + net factor income from abroad", "(b) GDP − depreciation", "(c) GNP − indirect taxes", "(d) GDP − subsidies"],
+      "correctOptionIndex": 1,
+      "explanation": "NDP = GDP − depreciation (consumption of fixed capital). Adding net factor income from abroad to GDP gives GNP.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["national income"]
+    },
+    {
+      "id": "gen-pre-geo-001", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Geography", "topicIds": ["pre.gs1.geography", "mains.gs1.geo.physical"],
+      "text": "Which of the following seismic waves cannot travel through liquids?",
+      "options": ["(a) P-waves", "(b) S-waves", "(c) Both P-waves and S-waves", "(d) Neither"],
+      "correctOptionIndex": 1,
+      "explanation": "S-waves (secondary waves) travel only through solids. Their absence beyond a certain distance from an earthquake's focus (the S-wave shadow zone) is key evidence that the Earth's outer core is liquid.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["interior of the earth"]
+    },
+    {
+      "id": "gen-pre-geo-002", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Geography", "topicIds": ["pre.gs1.geography"],
+      "text": "The Mohorovičić (Moho) discontinuity marks the boundary between:",
+      "options": ["(a) The crust and the mantle", "(b) The mantle and the outer core", "(c) The outer core and the inner core", "(d) The lithosphere and the hydrosphere"],
+      "correctOptionIndex": 0,
+      "explanation": "The Moho separates the crust from the mantle. The Gutenberg discontinuity separates the mantle from the core.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["interior of the earth"]
+    },
+    {
+      "id": "gen-pre-geo-003", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Geography", "topicIds": ["pre.gs1.geography"],
+      "text": "The Coromandel coast of Tamil Nadu receives a large share of its annual rainfall during:",
+      "options": ["(a) March–May", "(b) June–July", "(c) October–December", "(d) January–February"],
+      "correctOptionIndex": 2,
+      "explanation": "Much of the south-west monsoon's moisture is blocked from the Tamil Nadu coast, which receives substantial rain during the retreating monsoon and north-east monsoon season, roughly October to December.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["monsoon"]
+    },
+    {
+      "id": "gen-pre-env-001", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Environment", "topicIds": ["pre.gs1.environment"],
+      "text": "Which type of ecological pyramid is always upright?",
+      "options": ["(a) Pyramid of numbers", "(b) Pyramid of biomass", "(c) Pyramid of energy", "(d) None of the above"],
+      "correctOptionIndex": 2,
+      "explanation": "Energy decreases at each successive trophic level because only a fraction is transferred, so the pyramid of energy is always upright. Pyramids of numbers (e.g. a single tree supporting many insects) and biomass (e.g. many aquatic systems) can be inverted.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["ecosystem"]
+    },
+    {
+      "id": "gen-pre-env-002", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Environment", "topicIds": ["pre.gs1.environment"],
+      "text": "Which one of the following is NOT among the major causes of biodiversity loss described as the ‘Evil Quartet’?",
+      "options": ["(a) Habitat loss and fragmentation", "(b) Over-exploitation", "(c) Alien species invasions", "(d) Afforestation with native species"],
+      "correctOptionIndex": 3,
+      "explanation": "The ‘Evil Quartet’ (NCERT Biology XII) is habitat loss and fragmentation, over-exploitation, alien species invasions and co-extinctions. Afforestation with native species is a restoration measure.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["biodiversity"]
+    },
+    {
+      "id": "gen-pre-env-003", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Environment", "topicIds": ["pre.gs1.environment"],
+      "text": "Which of the following biodiversity hotspots does NOT include any part of Indian territory?",
+      "options": ["(a) Indo-Burma", "(b) Western Ghats and Sri Lanka", "(c) Himalaya", "(d) Madagascar and the Indian Ocean Islands"],
+      "correctOptionIndex": 3,
+      "explanation": "Parts of the Himalaya, Indo-Burma, Western Ghats and Sri Lanka, and Sundaland (Nicobar Islands) hotspots lie in India. The Madagascar and Indian Ocean Islands hotspot does not.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["biodiversity", "hotspots"]
+    },
+    {
+      "id": "gen-pre-art-001", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Art & Culture", "topicIds": ["pre.gs1.history", "mains.gs1.culture"],
+      "text": "Large monumental gateways known as gopurams are a characteristic feature of which temple style?",
+      "options": ["(a) Nagara", "(b) Dravida", "(c) Vesara", "(d) Indo-Islamic"],
+      "correctOptionIndex": 1,
+      "explanation": "Gopurams are characteristic of the Dravida (south Indian) style, in which temples are enclosed within compound walls. They became especially prominent in later South Indian temple complexes.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["temple architecture"]
+    },
+    {
+      "id": "gen-pre-art-002", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-GS1", "type": "mcq",
+      "subject": "Art & Culture", "topicIds": ["pre.gs1.history", "mains.gs1.culture"],
+      "text": "The Brihadeshwara temple at Thanjavur was built under the patronage of:",
+      "options": ["(a) Narasimhavarman I (Pallava)", "(b) Rajaraja I (Chola)", "(c) Krishnadevaraya (Vijayanagara)", "(d) Vishnuvardhana (Hoysala)"],
+      "correctOptionIndex": 1,
+      "explanation": "The Chola king Rajaraja I built the Brihadeshwara (Rajarajeshwara) temple, completed around 1010 CE — a landmark of the Dravida style.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["temple architecture", "Cholas"]
+    },
+    {
+      "id": "gen-csat-num-001", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-CSAT", "type": "mcq",
+      "subject": "CSAT — Numeracy", "topicIds": ["pre.csat.numeracy"],
+      "text": "The price of an article is increased by 20% and the new price is then reduced by 20%. What is the net change in price compared with the original?",
+      "options": ["(a) No change", "(b) 4% increase", "(c) 4% decrease", "(d) 2% decrease"],
+      "correctOptionIndex": 2,
+      "explanation": "Take the original as 100. After a 20% increase: 120. After a 20% decrease on 120: 96. Net change = 4% decrease.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["percentages"]
+    },
+    {
+      "id": "gen-csat-num-002", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-CSAT", "type": "mcq",
+      "subject": "CSAT — Numeracy", "topicIds": ["pre.csat.numeracy"],
+      "text": "A train 120 metres long passes a signal pole in 6 seconds. What is its speed in km/h?",
+      "options": ["(a) 20 km/h", "(b) 60 km/h", "(c) 72 km/h", "(d) 80 km/h"],
+      "correctOptionIndex": 2,
+      "explanation": "Speed = 120 m ÷ 6 s = 20 m/s. To convert to km/h multiply by 18/5: 20 × 18/5 = 72 km/h.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["speed, time and distance"]
+    },
+    {
+      "id": "gen-csat-log-001", "origin": "generatedPractice", "stage": "prelims", "paperCode": "PRE-CSAT", "type": "mcq",
+      "subject": "CSAT — Reasoning", "topicIds": ["pre.csat.logical"],
+      "text": "Statements: All A are B. Some B are C.\nConclusion: Some A are C.\nWhich of the following is correct?",
+      "options": ["(a) The conclusion definitely follows", "(b) The conclusion is definitely false", "(c) The conclusion does not necessarily follow", "(d) The statements contradict each other"],
+      "correctOptionIndex": 2,
+      "explanation": "The B's that are C may lie entirely outside A. A diagram where A sits inside B and C overlaps only the part of B outside A satisfies both statements while the conclusion is false — so it does not necessarily follow. It is not definitely false either, because another diagram makes it true.",
+      "explanationStatus": "generated", "status": "generated", "tags": ["syllogism"]
+    },
+    {
+      "id": "gen-mains-gs2-001", "origin": "generatedPractice", "stage": "mains", "paperCode": "MAINS-GS2", "type": "descriptive",
+      "subject": "Polity", "topicIds": ["mains.gs2.federalism"],
+      "text": "Discuss the role of the Finance Commission in strengthening fiscal federalism in India.",
+      "marks": 10, "wordLimit": 150,
+      "modelAnswerGuidance": "Introduction: one line on Article 280 and the Commission's five-year constitutional mandate.\nBody: (1) vertical devolution — share of divisible central taxes going to States; (2) horizontal distribution among States using criteria such as population, area, income distance and fiscal effort; (3) grants-in-aid under Article 275 and to local bodies; (4) a neutral, expert, periodic mechanism that reduces arbitrariness. Add a balancing point: rising cesses and surcharges are outside the divisible pool, and debates on criteria (e.g. population base) can create friction.\nConclusion: a forward-looking line on cooperative federalism and timely, predictable transfers.",
+      "status": "generated", "tags": ["fiscal federalism"]
+    },
+    {
+      "id": "gen-mains-gs1-001", "origin": "generatedPractice", "stage": "mains", "paperCode": "MAINS-GS1", "type": "descriptive",
+      "subject": "Geography", "topicIds": ["mains.gs1.geo.physical", "mains.gs1.geo.phenomena"],
+      "text": "Explain how the behaviour of seismic waves has helped us understand the structure of the Earth's interior.",
+      "marks": 10, "wordLimit": 150,
+      "modelAnswerGuidance": "Introduction: direct observation of the interior is impossible beyond shallow depths, so indirect evidence is essential.\nBody: P- and S-wave properties; refraction and changes of velocity at discontinuities (Moho, Gutenberg); the S-wave shadow zone implying a liquid outer core; P-wave behaviour indicating a solid inner core. A labelled diagram of wave paths and shadow zones earns marks here.\nConclusion: link to plate tectonics and earthquake preparedness.",
+      "status": "generated", "tags": ["interior of the earth"]
+    },
+    {
+      "id": "gen-mains-gs3-001", "origin": "generatedPractice", "stage": "mains", "paperCode": "MAINS-GS3", "type": "descriptive",
+      "subject": "Economy", "topicIds": ["mains.gs3.agri.subsidies"],
+      "text": "Examine the benefits and trade-offs of the Minimum Support Price regime for Indian agriculture.",
+      "marks": 15, "wordLimit": 250,
+      "modelAnswerGuidance": "Introduction: define MSP and who recommends it (Commission for Agricultural Costs and Prices).\nBenefits: price assurance and reduced distress sales; incentive for food grain production; supports food security through procurement.\nTrade-offs: procurement concentrated in a few crops and states; skew towards water-intensive paddy and wheat; fiscal and storage costs; limited reach to small farmers in many regions.\nWay forward: crop diversification incentives, broader procurement or price-deficiency approaches, better market infrastructure, and attention to farm incomes beyond price.\nConclusion: balance farmer security with sustainability and fiscal prudence.",
+      "status": "generated", "tags": ["agriculture", "MSP"]
+    },
+    {
+      "id": "gen-mains-gs1-002", "origin": "generatedPractice", "stage": "mains", "paperCode": "MAINS-GS1", "type": "descriptive",
+      "subject": "Society", "topicIds": ["mains.gs1.society.women", "mains.gs1.society.features"],
+      "text": "How is urbanisation changing the structure and functions of the Indian family?",
+      "marks": 10, "wordLimit": 150,
+      "modelAnswerGuidance": "Introduction: urbanisation as a driver of social change; cite a recent figure with its source if you have one.\nBody: rise of nuclear and single-person households; changing gender roles and women's employment; weaker joint-family support for elders and childcare; persistence of kinship networks through technology and remittances; new forms such as migrant households.\nConclusion: continuity and change coexist; policy implications for elder care and childcare.",
+      "status": "generated", "tags": ["family", "urbanisation"]
+    },
+    {
+      "id": "gen-mains-essay-001", "origin": "generatedPractice", "stage": "mains", "paperCode": "MAINS-ESSAY", "type": "essay",
+      "subject": "Essay", "topicIds": ["mains.essay.multiple", "mains.essay.order"],
+      "text": "Small steps, taken every day, travel further than grand plans.",
+      "marks": 125, "wordLimit": 1100,
+      "modelAnswerGuidance": "Interpret the statement first: it contrasts consistency with ambition, not ambition with failure. Possible flow: (1) individual level — learning, health, habits; (2) society — sanitation or literacy campaigns built on sustained, incremental change; (3) governance — iterative policy design versus big-bang reforms; (4) counter-view — some problems need bold structural change, and small steps without direction can drift; (5) synthesis — a clear direction plus steady execution. Use one or two concrete Indian examples and a closing line that returns to the individual.",
+      "status": "generated", "tags": ["philosophical essay"]
+    },
+    {
+      "id": "gen-mains-gs4-001", "origin": "generatedPractice", "stage": "mains", "paperCode": "MAINS-GS4", "type": "caseStudy",
+      "subject": "Ethics", "topicIds": ["mains.gs4.cases", "mains.gs4.public"],
+      "text": "You are the Sub-Divisional Officer in a hill district. A road project, strongly backed by local political leaders, is behind schedule and you are told to approve its next phase within a week. Residents of two villages have submitted a petition saying the new alignment passes through a landslide-prone slope and their only water source. The engineering report is incomplete. (a) Identify the stakeholders and the ethical issues involved. (b) What options do you have? Evaluate them. (c) What course of action would you adopt, and why?",
+      "marks": 20, "wordLimit": 250,
+      "modelAnswerGuidance": "Stakeholders: villagers, road users, contractor, political leaders, department, future residents, environment.\nEthical issues: public safety vs speed; accountability for an incomplete technical basis; political pressure vs impartiality; voice of affected communities.\nOptions: approve as directed (fast, but risks lives and is legally weak); reject outright (safe but delays a needed road); seek a time-bound expert review and site visit with residents, communicate transparently to superiors, and approve with conditions or a revised alignment.\nPreferred course: the third — document reasons in writing, set a short deadline for the geotechnical review, involve residents, keep superiors informed, and explore interim measures so the project is delayed as little as possible. Values: integrity, objectivity, empathy, accountability.",
+      "status": "generated", "tags": ["case study", "public safety"]
+    }
+  ]
+}

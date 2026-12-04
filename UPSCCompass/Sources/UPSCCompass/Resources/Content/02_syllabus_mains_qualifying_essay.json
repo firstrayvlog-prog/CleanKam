@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.syllabus.mains-qualifying-essay",
+  "title": "Official syllabus — Mains qualifying papers and Essay",
+  "description": "Paper A (Indian language), Paper B (English) and Paper I (Essay), with plain-language explanations.",
+  "source": {
+    "title": "Civil Services Examination Notification — Appendix I: Scheme and Syllabus of Examination",
+    "publisher": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/examinations/active-exams",
+    "note": "Official wording transcribed from recent CSE notifications; the Paper A and Paper B pattern lists are lightly condensed into one paragraph. Explanations are editorial. Eligibility for exemption from Paper A must be checked in the current notification."
+  },
+  "papers": [
+    {
+      "id": "mains-paper-a",
+      "stage": "mains",
+      "code": "MAINS-A",
+      "title": "Paper A — Indian Language (qualifying)",
+      "order": 30,
+      "marks": 300,
+      "durationHours": 3,
+      "isQualifying": true,
+      "officialPreamble": "The aim of the paper is to test the candidates' ability to read and understand serious discursive prose, and to express ideas clearly and correctly, in English and Indian language concerned. The pattern of questions would be broadly as follows: (i) comprehension of given passages, (ii) précis writing, (iii) usage and vocabulary, (iv) short essays, (v) translation from English to the Indian language and vice-versa. Note: the papers on Indian languages and English will be of Matriculation or equivalent standard and will be of qualifying nature only. The marks obtained in these papers will not be counted for ranking.",
+      "plainSummary": "A school-level (Class X) paper in one Indian language from the Eighth Schedule. You must clear the qualifying mark set in the notification (25% in recent years), but the marks don't count towards your rank. If you fail it, your other Mains papers are not evaluated.",
+      "preparationApproach": "Most candidates need only a few practice papers. Revise grammar and vocabulary, practise one précis and one translation a week in the final month, and write legibly. Candidates from certain north-eastern states and some persons with benchmark disability can be exempted — check the current notification.",
+      "qualifyingNote": "Qualifying only (minimum mark set in the notification, 25% in recent years). Exemption: candidates hailing from Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland and Sikkim, and certain persons with benchmark disability, have been exempted from Paper A in recent notifications. Verify in the current notification.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "mains-paper-a.main",
+          "title": "Pattern of Paper A",
+          "topics": [
+            {
+              "id": "mains.a.comprehension",
+              "officialText": "Comprehension of given passages.",
+              "plainExplanation": "Read a passage in the chosen Indian language and answer questions about it in that language.",
+              "preparationFocus": "Answer in your own words, briefly and directly. Don't copy whole sentences from the passage.",
+              "keyTerms": [{ "term": "Discursive prose", "meaning": "Writing that discusses and argues about a subject, like an editorial or essay, rather than a story." }]
+            },
+            {
+              "id": "mains.a.precis",
+              "officialText": "Précis writing.",
+              "plainExplanation": "Shortening a passage to about one-third of its length while keeping all the main ideas.",
+              "preparationFocus": "Identify the central idea, drop examples and repetition, write in your own words, and stay near the word limit.",
+              "keyTerms": [{ "term": "Précis", "meaning": "A short, accurate summary that keeps the essential meaning of the original." }]
+            },
+            {
+              "id": "mains.a.usage",
+              "officialText": "Usage and vocabulary.",
+              "plainExplanation": "Grammar, idioms, synonyms and antonyms, correct word usage and sentence correction in the chosen language.",
+              "preparationFocus": "Revise a school grammar book in the language and practise previous papers."
+            },
+            {
+              "id": "mains.a.essay",
+              "officialText": "Short essays.",
+              "plainExplanation": "Short essays on general topics in the chosen language.",
+              "preparationFocus": "Plan a beginning, middle and end; simple and correct language scores better than ambitious but faulty writing."
+            },
+            {
+              "id": "mains.a.translation",
+              "officialText": "Translation from English to the Indian language and vice-versa.",
+              "plainExplanation": "Translate short passages both ways, keeping meaning and tone.",
+              "preparationFocus": "Translate meaning, not word by word. Practise both directions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mains-paper-b",
+      "stage": "mains",
+      "code": "MAINS-B",
+      "title": "Paper B — English (qualifying)",
+      "order": 31,
+      "marks": 300,
+      "durationHours": 3,
+      "isQualifying": true,
+      "officialPreamble": "The pattern of questions would be broadly as follows: (i) comprehension of given passages, (ii) précis writing, (iii) usage and vocabulary, (iv) short essays.",
+      "plainSummary": "A Class X-level English paper. Like Paper A, it only needs to be cleared; it does not add to your rank. There is no exemption from Paper B.",
+      "preparationApproach": "Solve two or three previous papers under time to get comfortable with the format. Focus on précis and grammar accuracy.",
+      "qualifyingNote": "Qualifying only (minimum mark set in the notification, 25% in recent years). If you do not clear Papers A and B, your Essay, GS and Optional papers are not evaluated.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "mains-paper-b.main",
+          "title": "Pattern of Paper B",
+          "topics": [
+            {
+              "id": "mains.b.comprehension",
+              "officialText": "Comprehension of given passages.",
+              "plainExplanation": "Read English passages and answer questions in your own words.",
+              "preparationFocus": "Be brief and precise; answer exactly what is asked."
+            },
+            {
+              "id": "mains.b.precis",
+              "officialText": "Précis writing.",
+              "plainExplanation": "Summarise a passage to about one-third of its length.",
+              "preparationFocus": "Count words, give a title if asked, and avoid adding your own opinions.",
+              "keyTerms": [{ "term": "Précis", "meaning": "A short, accurate summary that keeps the essential meaning of the original." }]
+            },
+            {
+              "id": "mains.b.usage",
+              "officialText": "Usage and vocabulary.",
+              "plainExplanation": "Grammar correction, prepositions, word forms, synonyms, antonyms and idioms.",
+              "preparationFocus": "A standard school grammar revision plus previous papers is sufficient."
+            },
+            {
+              "id": "mains.b.essay",
+              "officialText": "Short essays.",
+              "plainExplanation": "A short essay (typically around 600 words) on a general topic.",
+              "preparationFocus": "Keep a clear structure and correct grammar; this is not the main Essay paper and does not need deep argument."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mains-essay",
+      "stage": "mains",
+      "code": "MAINS-ESSAY",
+      "title": "Paper I — Essay",
+      "order": 40,
+      "marks": 250,
+      "durationHours": 3,
+      "isQualifying": false,
+      "officialPreamble": "Candidates may be required to write essays on multiple topics. They will be expected to keep closely to the subject of the essay, to arrange their ideas in orderly fashion, and to write concisely. Credit will be given for effective and exact expression.",
+      "plainSummary": "You write two essays (one from each of two sections) in three hours. The topics can be philosophical (\"quotation-type\") or about issues such as society, economy, technology or governance. Marks count fully towards your rank.",
+      "preparationApproach": "Practise one full essay a week in the last few months, under time. For each essay, brainstorm for 15–20 minutes, write an outline, then write about 1,000–1,200 words. Ask a peer or mentor for feedback on structure and relevance, not just vocabulary.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "mains-essay.main",
+          "title": "What the Essay paper asks of you",
+          "topics": [
+            {
+              "id": "mains.essay.multiple",
+              "officialText": "Candidates may be required to write essays on multiple topics.",
+              "plainExplanation": "You will write more than one essay. In recent years the paper has had two sections of four topics each, and you choose one topic from each section.",
+              "preparationFocus": "Build breadth: be ready to write on a philosophical theme as well as a concrete issue. Collect a few examples, data points and quotations that work across many topics.",
+              "boundary": "The exact number of sections and topics can vary; read the paper's instructions on the day.",
+              "keyTerms": [{ "term": "Multiple topics", "meaning": "More than one essay must be written in the same three-hour paper." }]
+            },
+            {
+              "id": "mains.essay.subject",
+              "officialText": "They will be expected to keep closely to the subject of the essay.",
+              "plainExplanation": "Stay relevant. Every paragraph should help answer the topic as it is worded, not a related topic you prepared.",
+              "preparationFocus": "Before writing, underline the key words of the topic and rephrase it as a question. Check relevance at the end of every paragraph.",
+              "example": "For a topic about the limits of technology, a paragraph listing government digital schemes is only relevant if it shows a limit or a trade-off."
+            },
+            {
+              "id": "mains.essay.order",
+              "officialText": "To arrange their ideas in orderly fashion.",
+              "plainExplanation": "Structure matters: a clear introduction, a logical flow of arguments, counter-arguments, and a conclusion that ties it together.",
+              "preparationFocus": "Use a planned outline. Common, effective flows: past → present → future; dimensions (social, economic, political, ethical); or argument → counter-argument → synthesis."
+            },
+            {
+              "id": "mains.essay.concise",
+              "officialText": "And to write concisely.",
+              "plainExplanation": "Say things clearly and without padding. Long is not the same as good.",
+              "preparationFocus": "Cut repetition when you review practice essays. Aim for depth on a few strong points rather than shallow coverage of many."
+            },
+            {
+              "id": "mains.essay.expression",
+              "officialText": "Credit will be given for effective and exact expression.",
+              "plainExplanation": "Clear, precise language earns marks. Effective means it persuades; exact means it says precisely what you mean.",
+              "preparationFocus": "Prefer simple, correct sentences and specific examples over decorative vocabulary.",
+              "keyTerms": [{ "term": "Exact expression", "meaning": "Words chosen so the meaning is precise and unambiguous." }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
