@@ -2,6 +2,8 @@ name: UPSC Compass (macOS)
 
 on:
   push:
+    branches:
+      - claude/cleankam-backend-setup-QjIJG
     paths:
       - "UPSCCompass/**"
       - ".github/workflows/upsc-compass.yml"
@@ -10,6 +12,10 @@ on:
       - "UPSCCompass/**"
       - ".github/workflows/upsc-compass.yml"
   workflow_dispatch:
+
+concurrency:
+  group: upsc-compass-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build-and-test:
