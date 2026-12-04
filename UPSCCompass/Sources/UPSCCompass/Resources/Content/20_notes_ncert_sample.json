@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.notes.ncert-sample",
+  "title": "NCERT-based notes (sample set)",
+  "description": "Eleven original, exam-oriented summaries of selected NCERT chapters, mapped to the UPSC syllabus. A starter set — not complete NCERT coverage.",
+  "source": {
+    "title": "NCERT textbooks (titles listed per note)",
+    "publisher": "National Council of Educational Research and Training",
+    "note": "Original summaries written for this app; no textbook passages are reproduced. Chapter titles are given without numbers because numbering differs between editions, including the rationalised editions from 2023. Verify facts against the current edition."
+  },
+  "notes": [
+    {
+      "id": "note-polity-constitution-why-how",
+      "subject": "Polity",
+      "title": "Constitution: why and how it was made",
+      "ncertBook": "Indian Constitution at Work",
+      "ncertClass": "XI",
+      "chapter": "Constitution: Why and How?",
+      "topicIds": ["pre.gs1.polity", "mains.gs2.constitution"],
+      "summary": "A constitution sets the basic rules of a society: who has power, how decisions are made, what limits government, and what the society aspires to. India's Constitution was drafted by a Constituent Assembly over nearly three years and drew on the freedom movement's ideals as well as on other constitutions. Its authority rests on the representative and deliberative way it was made, and on the fact that it balances rigidity with the ability to be amended.",
+      "keyConcepts": [
+        { "title": "Functions of a constitution", "detail": "Provides basic coordination rules; specifies who decides (allocation of power); limits government (rights, separation of powers); and expresses the aspirations of the people (e.g. the Preamble)." },
+        { "title": "Why it is respected", "detail": "Its legitimacy comes from how it was made (a broadly representative assembly that debated openly), its balanced design, and that no single group's interest dominates it." },
+        { "title": "Borrowed but adapted", "detail": "The framers drew from the Government of India Act 1935 and other democracies, but adapted features to Indian conditions rather than copying." },
+        { "title": "A living document", "detail": "It can be amended through a procedure that varies by subject, and courts interpret it — so it changes while keeping its core." }
+      ],
+      "definitions": [
+        { "term": "Constituent Assembly", "meaning": "The body elected to draft India's Constitution." },
+        { "term": "Objectives Resolution", "meaning": "The resolution moved by Jawaharlal Nehru that set out the ideals the Constitution should embody; it shaped the Preamble." }
+      ],
+      "facts": [
+        { "text": "The Constituent Assembly held its first meeting on 9 December 1946.", "source": "NCERT Indian Constitution at Work; Constituent Assembly Debates" },
+        { "text": "The Objectives Resolution was moved in the Constituent Assembly on 13 December 1946.", "source": "Constituent Assembly Debates, Vol. I" },
+        { "text": "Members of the Constituent Assembly were elected indirectly by the members of the Provincial Legislative Assemblies, under the scheme of the Cabinet Mission (1946).", "source": "NCERT Indian Constitution at Work" },
+        { "text": "The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.", "source": "Constitution of India" },
+        { "text": "The Drafting Committee was chaired by Dr B. R. Ambedkar.", "source": "Constituent Assembly records" }
+      ],
+      "connections": [
+        "Basic structure doctrine (GS II): the Constitution's amendability has limits set by the Supreme Court.",
+        "Essay and Ethics: the Constituent Assembly as an example of deliberation and consensus-building.",
+        "Modern history (GS I): the 1935 Act and the national movement as the Constitution's historical underpinnings."
+      ],
+      "studyGuidance": [
+        "Prelims tends to test dates, bodies and sources of features; Mains asks why choices were made. Prepare both.",
+        "Read a few Constituent Assembly debate summaries (e.g. on federalism or language) — they give excellent examples for Mains answers."
+      ],
+      "revisionPoints": [
+        "Four functions: coordination, allocation of power, limits on government, aspirations.",
+        "First meeting 9 Dec 1946; Objectives Resolution 13 Dec 1946; adopted 26 Nov 1949; in force 26 Jan 1950.",
+        "Indirect election by provincial assemblies under the Cabinet Mission plan.",
+        "Legitimacy from the process of making it, balanced design and adaptability."
+      ],
+      "status": "sample",
+      "readingMinutes": 6
+    },
+    {
+      "id": "note-polity-fundamental-rights",
+      "subject": "Polity",
+      "title": "Fundamental Rights",
+      "ncertBook": "Indian Constitution at Work",
+      "ncertClass": "XI",
+      "chapter": "Rights in the Indian Constitution",
+      "topicIds": ["pre.gs1.polity", "mains.gs2.constitution"],
+      "summary": "Part III of the Constitution lists Fundamental Rights that protect individuals against the state and, in some cases, against other people. They are enforceable in court: a person can go directly to the Supreme Court or a High Court if they are violated. Rights are not absolute — the Constitution allows reasonable restrictions — and courts have steadily expanded their meaning, especially of the right to life.",
+      "keyConcepts": [
+        { "title": "Six groups of rights", "detail": "Right to Equality; Right to Freedom; Right against Exploitation; Right to Freedom of Religion; Cultural and Educational Rights; Right to Constitutional Remedies." },
+        { "title": "Justiciable", "detail": "Unlike Directive Principles, Fundamental Rights can be enforced by courts." },
+        { "title": "Reasonable restrictions", "detail": "Freedoms such as speech can be limited on grounds listed in the Constitution, e.g. public order or the sovereignty and integrity of India." },
+        { "title": "Expansion through interpretation", "detail": "After Maneka Gandhi v. Union of India (1978), Article 21 requires procedure to be fair, just and reasonable; courts have read many rights into it, such as privacy." }
+      ],
+      "definitions": [
+        { "term": "Writ", "meaning": "A formal court order. The five writs are habeas corpus, mandamus, prohibition, certiorari and quo warranto." },
+        { "term": "Habeas corpus", "meaning": "An order to produce a detained person before the court so the legality of the detention can be examined." },
+        { "term": "Mandamus", "meaning": "An order directing a public authority to perform a duty it is legally bound to perform." }
+      ],
+      "facts": [
+        { "text": "Fundamental Rights are in Part III of the Constitution, Articles 12 to 35.", "source": "Constitution of India, Part III" },
+        { "text": "Article 32 gives the right to move the Supreme Court for enforcement of Fundamental Rights.", "source": "Constitution of India, Art. 32" },
+        { "text": "The 44th Amendment (1978) removed the right to property from the list of Fundamental Rights; it is now a constitutional right under Article 300A.", "source": "Constitution (Forty-fourth Amendment) Act, 1978" },
+        { "text": "Article 17 abolishes untouchability and forbids its practice in any form.", "source": "Constitution of India, Art. 17" },
+        { "text": "Since the 44th Amendment, the rights under Articles 20 and 21 cannot be suspended during a national emergency.", "source": "Constitution of India, Art. 359" }
+      ],
+      "connections": [
+        "Directive Principles (Part IV): debates on balancing rights and socio-economic goals.",
+        "Social justice (GS II): rights of vulnerable sections and laws protecting them.",
+        "Ethics (GS IV): rights as the foundation of a citizen-centric administration."
+      ],
+      "studyGuidance": [
+        "Make a one-page table of Articles 14–32 with a landmark case against each — it serves both Prelims and Mains.",
+        "When news mentions a rights-related judgment, map it to the specific article immediately."
+      ],
+      "revisionPoints": [
+        "Part III, Arts 12–35; six groups of rights.",
+        "Art 32: remedy in the Supreme Court; five writs.",
+        "Property: Fundamental Right removed by 44th Amendment → Art 300A.",
+        "Arts 20 and 21 cannot be suspended in emergency.",
+        "Maneka Gandhi (1978): procedure must be fair, just and reasonable."
+      ],
+      "status": "sample",
+      "readingMinutes": 7
+    },
+    {
+      "id": "note-polity-federalism",
+      "subject": "Polity",
+      "title": "Federalism in India",
+      "ncertBook": "Indian Constitution at Work",
+      "ncertClass": "XI",
+      "chapter": "Federalism",
+      "topicIds": ["pre.gs1.polity", "mains.gs2.federalism"],
+      "summary": "India divides powers between the Union and the States, but with a strong centre — a design shaped by Partition and the need for unity. The Constitution lists subjects in three lists, gives residuary powers to the Union, and includes provisions such as emergency powers and the Governor's role that can tilt the balance. At the same time, it provides special arrangements for diverse regions, including autonomous councils for tribal areas.",
+      "keyConcepts": [
+        { "title": "Division of powers", "detail": "The Seventh Schedule has the Union List, State List and Concurrent List. On Concurrent subjects, Union law generally prevails in case of conflict." },
+        { "title": "Strong centre", "detail": "Residuary powers lie with the Union; Parliament can reorganise state boundaries; emergency provisions allow central control." },
+        { "title": "Fiscal federalism", "detail": "The Finance Commission recommends how tax revenues are shared between the Union and States; the GST Council is a joint forum for indirect taxes." },
+        { "title": "Asymmetric arrangements", "detail": "Some regions have special provisions, e.g. the Sixth Schedule's Autonomous District Councils in tribal areas of Assam, Meghalaya, Tripura and Mizoram." }
+      ],
+      "definitions": [
+        { "term": "Residuary powers", "meaning": "Power to make laws on subjects not listed in any of the three lists." },
+        { "term": "Cooperative federalism", "meaning": "Union and States working together on shared goals rather than as rivals." }
+      ],
+      "facts": [
+        { "text": "Residuary powers of legislation are vested in Parliament.", "source": "Constitution of India, Art. 248" },
+        { "text": "The Finance Commission is constituted under Article 280.", "source": "Constitution of India, Art. 280" },
+        { "text": "The GST Council was created by Article 279A, inserted by the Constitution (One Hundred and First Amendment) Act, 2016.", "source": "Constitution of India, Art. 279A" },
+        { "text": "In S. R. Bommai v. Union of India (1994), the Supreme Court held that the imposition of President's Rule under Article 356 is subject to judicial review.", "source": "S. R. Bommai v. Union of India, (1994) 3 SCC 1" },
+        { "text": "The Sixth Schedule provides for the administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram through Autonomous District Councils.", "source": "Constitution of India, Art. 244(2) and Sixth Schedule" }
+      ],
+      "connections": [
+        "Devolution to local bodies (GS II): the 73rd and 74th Amendments extend federalism downward.",
+        "North-East and internal security (GS III): autonomy arrangements as tools of accommodation.",
+        "Economy (GS III): Finance Commission transfers and GST shape states' fiscal capacity."
+      ],
+      "studyGuidance": [
+        "For Mains, a balanced answer notes both the centralising features and the cooperative mechanisms.",
+        "If you are from or interested in a Sixth Schedule area, study how its District Council works — first-hand examples strengthen Mains and interview answers."
+      ],
+      "revisionPoints": [
+        "Seventh Schedule: Union, State and Concurrent Lists.",
+        "Residuary powers: Union (Art 248).",
+        "Finance Commission (Art 280); GST Council (Art 279A, 101st Amendment).",
+        "S. R. Bommai (1994): Art 356 is subject to judicial review.",
+        "Sixth Schedule: ADCs in Assam, Meghalaya, Tripura, Mizoram."
+      ],
+      "status": "sample",
+      "readingMinutes": 7
+    },
+    {
+      "id": "note-eco-national-income",
+      "subject": "Economy",
+      "title": "National income accounting",
+      "ncertBook": "Introductory Macroeconomics",
+      "ncertClass": "XII",
+      "chapter": "National Income Accounting",
+      "topicIds": ["pre.gs1.economy", "mains.gs3.planning"],
+      "summary": "National income measures what an economy produces in a year. It can be calculated in three equivalent ways — adding the value added by producers, adding all final spending, or adding all incomes earned. Care is needed to count only final goods (to avoid double counting) and to separate changes in prices from changes in real output.",
+      "keyConcepts": [
+        { "title": "Three methods", "detail": "Product (value added) method, expenditure method, and income method. In principle all three give the same total." },
+        { "title": "Final vs intermediate goods", "detail": "Only final goods and services are counted; counting intermediate goods as well would double count." },
+        { "title": "Domestic vs national", "detail": "‘Domestic’ means produced within the country's territory; ‘national’ means produced by the country's normal residents, wherever they are." },
+        { "title": "Nominal vs real", "detail": "Nominal GDP uses current prices; real GDP uses constant (base-year) prices, so it reflects changes in output only." }
+      ],
+      "definitions": [
+        { "term": "GDP", "meaning": "Market value of all final goods and services produced within a country's domestic territory in a year." },
+        { "term": "GNP", "meaning": "GDP plus net factor income from abroad." },
+        { "term": "NDP", "meaning": "GDP minus depreciation (consumption of fixed capital)." },
+        { "term": "GDP deflator", "meaning": "Nominal GDP divided by real GDP, multiplied by 100 — a measure of the overall price level." },
+        { "term": "Transfer payments", "meaning": "Payments without any good or service in return, such as pensions or scholarships; they are not part of national income." }
+      ],
+      "facts": [
+        { "text": "GNP = GDP + net factor income from abroad.", "source": "NCERT Introductory Macroeconomics" },
+        { "text": "NDP = GDP − depreciation.", "source": "NCERT Introductory Macroeconomics" },
+        { "text": "India's official national accounts are compiled by the National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation.", "source": "MoSPI" }
+      ],
+      "connections": [
+        "Growth vs development (GS III): GDP does not capture distribution, environment or well-being.",
+        "Prelims economy: conceptual questions on what is or isn't included in GDP.",
+        "Essay: limits of GDP as a measure of progress is a recurring theme."
+      ],
+      "studyGuidance": [
+        "Practise classifying examples (a second-hand car sale, a pension, a home-maker's work) as included or excluded — Prelims loves these.",
+        "Remember the base-year concept when reading growth figures in the news."
+      ],
+      "revisionPoints": [
+        "Three methods: product (value added), expenditure, income.",
+        "Count final goods only; avoid double counting.",
+        "GNP = GDP + NFIA; NDP = GDP − depreciation.",
+        "Real GDP uses constant prices; deflator = nominal/real × 100.",
+        "Transfer payments are excluded."
+      ],
+      "status": "sample",
+      "readingMinutes": 6
+    },
+    {
+      "id": "note-eco-money-banking",
+      "subject": "Economy",
+      "title": "Money and banking",
+      "ncertBook": "Introductory Macroeconomics",
+      "ncertClass": "XII",
+      "chapter": "Money and Banking",
+      "topicIds": ["pre.gs1.economy", "mains.gs3.planning"],
+      "summary": "Money solves the problems of barter by serving as a medium of exchange, a unit of account and a store of value. Commercial banks create money by lending a part of their deposits, and the central bank influences how much money and credit there is through tools such as reserve requirements, policy rates and open market operations.",
+      "keyConcepts": [
+        { "title": "Functions of money", "detail": "Medium of exchange, unit of account, store of value, and standard of deferred payment." },
+        { "title": "Money creation", "detail": "Banks keep a fraction of deposits as reserves and lend the rest; loans become new deposits, multiplying the money supply." },
+        { "title": "Money multiplier", "detail": "How much the money supply expands relative to high-powered money; it depends on the public's currency–deposit ratio and banks' reserve–deposit ratio." },
+        { "title": "Monetary policy tools", "detail": "Quantitative tools such as the Cash Reserve Ratio, Statutory Liquidity Ratio, repo rate and open market operations." }
+      ],
+      "definitions": [
+        { "term": "High-powered money (reserve money)", "meaning": "Currency held by the public plus reserves of banks; the base on which money supply is built." },
+        { "term": "Repo rate", "meaning": "The rate at which the RBI lends to banks against government securities for short periods." },
+        { "term": "Open market operations", "meaning": "Purchase or sale of government securities by the central bank to inject or absorb liquidity." }
+      ],
+      "facts": [
+        { "text": "The Reserve Bank of India was established in 1935 under the Reserve Bank of India Act, 1934.", "source": "Reserve Bank of India" },
+        { "text": "M1 consists of currency held by the public, demand deposits with banks, and other deposits with the RBI.", "source": "NCERT Introductory Macroeconomics; RBI definitions" },
+        { "text": "M3 (broad money) is M1 plus net time deposits with banks.", "source": "NCERT Introductory Macroeconomics; RBI definitions" }
+      ],
+      "connections": [
+        "Inflation and growth (GS III): the RBI's monetary policy framework and inflation targeting.",
+        "Financial inclusion (Prelims and GS II): banking access as a social sector issue.",
+        "Current affairs: each Monetary Policy Committee decision is a chance to revise these tools."
+      ],
+      "studyGuidance": [
+        "For each tool, ask: if the RBI raises it, what happens to liquidity, lending and inflation? Write the chain of effects.",
+        "Check the RBI website for current definitions of policy rates, as frameworks are revised from time to time."
+      ],
+      "revisionPoints": [
+        "Four functions of money.",
+        "Banks create money by lending; the multiplier depends on currency–deposit and reserve–deposit ratios.",
+        "M1 = currency + demand deposits + other deposits with RBI; M3 = M1 + net time deposits.",
+        "RBI: established 1935 under the RBI Act, 1934.",
+        "Tools: CRR, SLR, repo, OMOs."
+      ],
+      "status": "sample",
+      "readingMinutes": 6
+    },
+    {
+      "id": "note-geo-interior-earth",
+      "subject": "Geography",
+      "title": "Interior of the Earth",
+      "ncertBook": "Fundamentals of Physical Geography",
+      "ncertClass": "XI",
+      "chapter": "Interior of the Earth",
+      "topicIds": ["pre.gs1.geography", "mains.gs1.geo.physical", "mains.gs1.geo.phenomena"],
+      "summary": "We cannot see inside the Earth, so most of what we know comes from indirect evidence — especially how earthquake (seismic) waves travel. Changes in wave speed and the absence of some waves in certain zones reveal a layered structure: crust, mantle and core, with a liquid outer core and a solid inner core.",
+      "keyConcepts": [
+        { "title": "Direct and indirect sources", "detail": "Direct: mining, drilling, volcanic material. Indirect: seismic waves, gravity, magnetic field, meteorites, temperature and pressure gradients." },
+        { "title": "Body waves", "detail": "P-waves (primary) travel through solids, liquids and gases. S-waves (secondary) travel only through solids." },
+        { "title": "Shadow zones", "detail": "Areas where certain seismic waves are not recorded. The S-wave shadow zone is evidence that the outer core is liquid." },
+        { "title": "Layers", "detail": "Crust (thin, rigid), mantle (including the asthenosphere, a weaker, partly molten zone that is a source of magma), outer core (liquid) and inner core (solid), mainly iron and nickel." }
+      ],
+      "definitions": [
+        { "term": "Lithosphere", "meaning": "The crust and the uppermost solid part of the mantle." },
+        { "term": "Asthenosphere", "meaning": "The weaker upper part of the mantle below the lithosphere." },
+        { "term": "Discontinuity", "meaning": "A boundary inside the Earth where seismic wave speeds change sharply." }
+      ],
+      "facts": [
+        { "text": "Oceanic crust is thinner (about 5 km) than continental crust (about 30 km on average, and thicker under major mountain systems).", "source": "NCERT Fundamentals of Physical Geography" },
+        { "text": "S-waves do not travel through liquids.", "source": "NCERT Fundamentals of Physical Geography" },
+        { "text": "The boundary between the crust and mantle is the Mohorovičić (Moho) discontinuity; between the mantle and core is the Gutenberg discontinuity.", "source": "Standard physical geography; NCERT" }
+      ],
+      "connections": [
+        "Plate tectonics and earthquakes (GS I): the lithosphere moves over the asthenosphere.",
+        "Volcanism (GS I) and disaster management (GS III).",
+        "General science (Prelims): wave properties."
+      ],
+      "studyGuidance": [
+        "Draw the layered Earth diagram with wave paths and shadow zones from memory — it is a reusable Mains diagram.",
+        "Prelims often tests which wave travels through which medium."
+      ],
+      "revisionPoints": [
+        "Knowledge of the interior is mostly from seismic waves.",
+        "P-waves: all media; S-waves: solids only.",
+        "S-wave shadow zone ⇒ liquid outer core.",
+        "Moho: crust/mantle; Gutenberg: mantle/core.",
+        "Oceanic crust ~5 km; continental ~30 km average."
+      ],
+      "status": "sample",
+      "readingMinutes": 5
+    },
+    {
+      "id": "note-geo-indian-monsoon",
+      "subject": "Geography",
+      "title": "The Indian monsoon",
+      "ncertBook": "India: Physical Environment",
+      "ncertClass": "XI",
+      "chapter": "Climate",
+      "topicIds": ["pre.gs1.geography", "mains.gs3.agri.crops"],
+      "summary": "India's climate is dominated by the monsoon — a seasonal reversal of winds that brings most of the country's rainfall between June and September. Its onset, strength and distribution depend on interacting factors including land–sea heating differences, the northward shift of the inter-tropical convergence zone, upper-air jet streams and ocean–atmosphere patterns such as El Niño. Because so much farming is rain-fed, monsoon variability affects the whole economy.",
+      "keyConcepts": [
+        { "title": "Seasonal reversal of winds", "detail": "Winds blow from sea to land in summer (south-west monsoon) and from land to sea in winter (north-east)." },
+        { "title": "Mechanism (simplified)", "detail": "Strong summer heating of land, northward shift of the ITCZ, heating of the Tibetan Plateau and changes in jet streams together pull in moist south-west winds." },
+        { "title": "Branches", "detail": "The Arabian Sea branch and the Bay of Bengal branch reach different parts of the country." },
+        { "title": "Retreating monsoon", "detail": "As the monsoon withdraws in October–November, the Tamil Nadu coast receives significant rain from north-east winds." },
+        { "title": "Breaks and variability", "detail": "Rain comes in wet spells separated by breaks; El Niño years are often associated with weaker monsoons, though not always." }
+      ],
+      "definitions": [
+        { "term": "ITCZ", "meaning": "Inter-Tropical Convergence Zone: a low-pressure belt near the equator where trade winds meet; it shifts north in summer." },
+        { "term": "El Niño", "meaning": "Periodic warming of the central and eastern tropical Pacific that affects weather worldwide." }
+      ],
+      "facts": [
+        { "text": "The normal date of monsoon onset over Kerala is around 1 June.", "source": "India Meteorological Department" },
+        { "text": "The south-west monsoon season is defined as June to September.", "source": "India Meteorological Department" }
+      ],
+      "connections": [
+        "Agriculture (GS III): cropping patterns, irrigation needs and kharif output.",
+        "Disaster management (GS III): floods, droughts and landslides.",
+        "Economy (Prelims): food inflation and rural demand."
+      ],
+      "studyGuidance": [
+        "Use a map to trace the two branches and the regions they influence.",
+        "Explain the monsoon in Mains with a simple labelled diagram, then connect it to an impact (agriculture, water, disasters)."
+      ],
+      "revisionPoints": [
+        "Monsoon = seasonal reversal of winds.",
+        "Factors: land–sea heating, ITCZ shift, Tibetan Plateau, jet streams, El Niño.",
+        "Onset over Kerala ~1 June; season June–September.",
+        "Two branches: Arabian Sea and Bay of Bengal.",
+        "Tamil Nadu coast: rain during the retreating (north-east) monsoon."
+      ],
+      "status": "sample",
+      "readingMinutes": 6
+    },
+    {
+      "id": "note-env-ecosystem",
+      "subject": "Environment",
+      "title": "Ecosystem: structure and function",
+      "ncertBook": "Biology",
+      "ncertClass": "XII",
+      "chapter": "Ecosystem",
+      "topicIds": ["pre.gs1.environment", "mains.gs3.environment"],
+      "summary": "An ecosystem is a functional unit of nature where living organisms interact with each other and their physical environment. Energy flows one way — from the sun through producers to consumers — and only a small part passes from one level to the next, while nutrients cycle repeatedly. Ecosystems also change over time through ecological succession.",
+      "keyConcepts": [
+        { "title": "Components", "detail": "Biotic (producers, consumers, decomposers) and abiotic (light, water, soil, temperature)." },
+        { "title": "Productivity", "detail": "Gross primary productivity is total production by plants; net primary productivity is what remains after their own respiration, available to consumers." },
+        { "title": "Energy flow", "detail": "Unidirectional. Roughly 10% of energy at one trophic level is transferred to the next (the ten per cent law)." },
+        { "title": "Ecological pyramids", "detail": "Pyramids of number, biomass and energy. The pyramid of energy is always upright; the pyramid of biomass in many aquatic ecosystems can be inverted." },
+        { "title": "Succession", "detail": "Gradual, predictable change in species composition, starting from pioneer species and moving towards a climax community." }
+      ],
+      "definitions": [
+        { "term": "Trophic level", "meaning": "The position an organism occupies in a food chain." },
+        { "term": "Decomposition", "meaning": "Breakdown of dead organic matter into simpler substances by decomposers such as bacteria and fungi." },
+        { "term": "Ecosystem services", "meaning": "Benefits people get from ecosystems, such as pollination, clean water and climate regulation." }
+      ],
+      "facts": [
+        { "text": "Only about 10 per cent of energy is transferred from one trophic level to the next (Lindeman's ten per cent law).", "source": "NCERT Biology Class XII, Ecosystem" },
+        { "text": "The pyramid of energy is always upright.", "source": "NCERT Biology Class XII, Ecosystem" }
+      ],
+      "connections": [
+        "Biodiversity and conservation (Prelims, GS III).",
+        "Climate change: ecosystems as carbon sinks.",
+        "Environmental impact assessment (GS III): measuring effects on ecosystem services."
+      ],
+      "studyGuidance": [
+        "Prelims frequently tests the direction and shape of ecological pyramids; practise examples (grassland, pond, single tree).",
+        "In Mains, mention ecosystem services when arguing for conservation — it links ecology to economics."
+      ],
+      "revisionPoints": [
+        "Biotic + abiotic components.",
+        "GPP − plant respiration = NPP.",
+        "Energy flow is one-way; ~10% transfer per level.",
+        "Energy pyramid always upright; biomass pyramid can be inverted in water.",
+        "Succession: pioneer → climax community."
+      ],
+      "status": "sample",
+      "readingMinutes": 5
+    },
+    {
+      "id": "note-env-biodiversity",
+      "subject": "Environment",
+      "title": "Biodiversity and conservation",
+      "ncertBook": "Biology",
+      "ncertClass": "XII",
+      "chapter": "Biodiversity and Conservation",
+      "topicIds": ["pre.gs1.environment", "mains.gs3.environment"],
+      "summary": "Biodiversity is the variety of life at genetic, species and ecosystem levels. India is one of the world's megadiverse countries. Biodiversity is being lost mainly through habitat destruction, over-exploitation, invasive species and co-extinctions. Conservation happens in natural habitats (in situ) and outside them (ex situ).",
+      "keyConcepts": [
+        { "title": "Three levels", "detail": "Genetic diversity (within a species), species diversity, and ecological (ecosystem) diversity." },
+        { "title": "Why it matters", "detail": "Narrowly utilitarian (food, medicine), broadly utilitarian (ecosystem services) and ethical reasons." },
+        { "title": "Causes of loss — the ‘Evil Quartet’", "detail": "Habitat loss and fragmentation; over-exploitation; alien species invasions; co-extinctions." },
+        { "title": "Conservation", "detail": "In situ: national parks, sanctuaries, biosphere reserves, sacred groves. Ex situ: zoos, botanical gardens, seed and gene banks." }
+      ],
+      "definitions": [
+        { "term": "Biodiversity hotspot", "meaning": "A region with very high species richness and endemism that has also lost much of its original habitat." },
+        { "term": "Endemic species", "meaning": "A species found naturally only in a particular region." },
+        { "term": "Biosphere reserve", "meaning": "A protected area with a core zone (strict protection), buffer zone and transition zone where people live and work." }
+      ],
+      "facts": [
+        { "text": "India is one of the 12 megadiversity countries of the world.", "source": "NCERT Biology Class XII, Biodiversity and Conservation" },
+        { "text": "India has about 2.4 per cent of the world's land area but about 8.1 per cent of global species diversity.", "source": "NCERT Biology Class XII, Biodiversity and Conservation" },
+        { "text": "Parts of four biodiversity hotspots fall in India: the Himalaya, Indo-Burma, the Western Ghats and Sri Lanka, and Sundaland (including the Nicobar Islands).", "source": "Conservation International hotspot list; MoEFCC" }
+      ],
+      "connections": [
+        "Current affairs: species in the news, IUCN Red List categories, protected areas.",
+        "International conventions (Prelims): Convention on Biological Diversity, CITES, Ramsar.",
+        "North-East India (GS I/III): Indo-Burma hotspot and community-led conservation."
+      ],
+      "studyGuidance": [
+        "Make a map of India's hotspots, major biosphere reserves and a few national parks per region.",
+        "When an animal is in the news, note its range, IUCN status and the protected area involved."
+      ],
+      "revisionPoints": [
+        "Genetic, species and ecosystem diversity.",
+        "Evil Quartet: habitat loss, over-exploitation, alien species, co-extinctions.",
+        "India: one of 12 megadiverse countries; ~2.4% land, ~8.1% species.",
+        "Four hotspots partly in India.",
+        "In situ vs ex situ conservation."
+      ],
+      "status": "sample",
+      "readingMinutes": 6
+    },
+    {
+      "id": "note-art-temple-architecture",
+      "subject": "Art & Culture",
+      "title": "Temple architecture: Nagara, Dravida and Vesara",
+      "ncertBook": "An Introduction to Indian Art (Part I)",
+      "ncertClass": "XI",
+      "chapter": "Temple Architecture and Sculpture",
+      "topicIds": ["pre.gs1.history", "mains.gs1.culture"],
+      "summary": "The Hindu temple developed from a simple shrine into elaborate complexes. Two main styles emerged — Nagara in the north and Dravida in the south — with a mixed Vesara style in the Deccan. All share a sanctum (garbhagriha) housing the main deity, but differ in the shape of the tower, the gateways and the enclosure.",
+      "keyConcepts": [
+        { "title": "Basic parts", "detail": "Garbhagriha (sanctum), mandapa (hall for worshippers), the tower above the sanctum (shikhara in the north, vimana in the south), and often a circumambulatory path." },
+        { "title": "Nagara (north)", "detail": "Curvilinear shikhara rising above the sanctum; temples usually built on a raised platform; elaborate boundary walls and gateways are less common than in the south." },
+        { "title": "Dravida (south)", "detail": "Pyramidal, stepped vimana; temple enclosed within a compound wall; large gateways (gopurams) became prominent, especially in later periods." },
+        { "title": "Vesara (Deccan)", "detail": "Combines features of both, seen in temples built under the later Chalukyas and the Hoysalas." }
+      ],
+      "definitions": [
+        { "term": "Garbhagriha", "meaning": "‘Womb-house’: the small sanctum that houses the main deity." },
+        { "term": "Gopuram", "meaning": "A monumental gateway tower in the Dravida style." }
+      ],
+      "facts": [
+        { "text": "The Brihadeshwara (Rajarajeshwara) temple at Thanjavur was built by the Chola king Rajaraja I and completed around 1010 CE.", "source": "NCERT An Introduction to Indian Art; ASI" },
+        { "text": "The temples at Khajuraho were built mainly under the Chandela rulers and are examples of the Nagara style.", "source": "NCERT An Introduction to Indian Art; ASI" },
+        { "text": "The Sun Temple at Konark was built in the 13th century under the Eastern Ganga dynasty.", "source": "NCERT An Introduction to Indian Art; ASI" }
+      ],
+      "connections": [
+        "Medieval history (Prelims): dynasties and their patronage of art.",
+        "Indian culture (GS I): continuity between architecture, sculpture and literature.",
+        "Tourism and heritage conservation (GS I/III)."
+      ],
+      "studyGuidance": [
+        "Use images: recognising a shikhara versus a vimana is far easier visually than from text.",
+        "Prepare a three-column comparison table — it is useful for both Prelims statements and Mains answers."
+      ],
+      "revisionPoints": [
+        "Common core: garbhagriha, mandapa, tower.",
+        "Nagara: curvilinear shikhara, raised platform — e.g. Khajuraho.",
+        "Dravida: pyramidal vimana, compound wall, gopurams — e.g. Thanjavur.",
+        "Vesara: mixed, Deccan — later Chalukyas, Hoysalas.",
+        "Konark Sun Temple: 13th century, Eastern Gangas."
+      ],
+      "status": "sample",
+      "readingMinutes": 5
+    },
+    {
+      "id": "note-soc-indian-society",
+      "subject": "Society",
+      "title": "Indian society: structure and diversity",
+      "ncertBook": "Indian Society",
+      "ncertClass": "XII",
+      "chapter": "Selected chapters (demographic structure; social institutions; diversity)",
+      "topicIds": ["mains.gs1.society.features", "mains.gs1.society.empowerment"],
+      "summary": "Indian society is shaped by institutions such as caste, kinship and family, and by deep diversity of language, religion, region and tribe. These institutions are changing under the influence of the market, urbanisation, law and democracy. Understanding both continuity and change is the key to GS I society questions.",
+      "keyConcepts": [
+        { "title": "Demographic structure", "detail": "Population size, age structure, sex ratio and migration shape social and economic outcomes, including the ‘demographic dividend’." },
+        { "title": "Caste", "detail": "A system of hereditary groups historically linked to occupation and social hierarchy; it has changed with law, education and economic change but remains socially and politically significant." },
+        { "title": "Tribal communities", "detail": "Diverse communities with distinct ways of life; the Constitution provides special protections, including the Fifth and Sixth Schedules." },
+        { "title": "Family and kinship", "detail": "Shift from joint to nuclear households in many areas, while kinship networks remain important." },
+        { "title": "Unity in diversity", "detail": "Diversity is not a problem in itself; challenges arise when differences become a basis for inequality or conflict." }
+      ],
+      "definitions": [
+        { "term": "Sex ratio", "meaning": "In India, the number of females per 1,000 males." },
+        { "term": "Demographic dividend", "meaning": "The economic growth potential when the working-age share of a population is large." }
+      ],
+      "facts": [
+        { "text": "Census 2011 recorded India's population as about 121 crore (1.21 billion).", "source": "Census of India 2011" },
+        { "text": "Census 2011 recorded a sex ratio of 943 females per 1,000 males.", "source": "Census of India 2011" },
+        { "text": "Article 17 of the Constitution abolishes untouchability.", "source": "Constitution of India, Art. 17" }
+      ],
+      "connections": [
+        "Polity (GS II): protections for Scheduled Castes and Scheduled Tribes.",
+        "Economy (GS III): demographic dividend and employment.",
+        "Essay: identity, diversity and social change are frequent themes."
+      ],
+      "studyGuidance": [
+        "Society answers improve greatly with one data point and one concrete example per paragraph. Name the survey you cite.",
+        "Avoid generalising about any community; show awareness of regional variation."
+      ],
+      "revisionPoints": [
+        "Institutions: caste, tribe, family and kinship.",
+        "Census 2011: ~121 crore people; sex ratio 943.",
+        "Fifth and Sixth Schedules protect tribal areas.",
+        "Art 17 abolishes untouchability.",
+        "Diversity is a resource; inequality is the problem."
+      ],
+      "status": "sample",
+      "readingMinutes": 6
+    }
+  ]
+}

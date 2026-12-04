@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.syllabus.optional-interview",
+  "title": "Optional subject papers and Personality Test",
+  "description": "The structure of the optional papers (detailed syllabi are a coverage gap) and the Personality Test.",
+  "source": {
+    "title": "Civil Services Examination Notification — Appendix I: Scheme and Syllabus of Examination",
+    "publisher": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/examinations/active-exams",
+    "note": "List of optional subjects and Personality Test description transcribed from recent CSE notifications. Detailed optional syllabi are not bundled."
+  },
+  "papers": [
+    {
+      "id": "mains-optional",
+      "stage": "mains",
+      "code": "MAINS-OPT",
+      "title": "Papers VI & VII — Optional Subject",
+      "order": 90,
+      "marks": 500,
+      "durationHours": 6,
+      "isQualifying": false,
+      "officialPreamble": "Paper VI: Optional Subject — Paper 1 (250 marks). Paper VII: Optional Subject — Paper 2 (250 marks). Candidates may choose any optional subject from amongst the list of subjects: Agriculture; Animal Husbandry and Veterinary Science; Anthropology; Botany; Chemistry; Civil Engineering; Commerce and Accountancy; Economics; Electrical Engineering; Geography; Geology; History; Law; Management; Mathematics; Mechanical Engineering; Medical Science; Philosophy; Physics; Political Science and International Relations; Psychology; Public Administration; Sociology; Statistics; Zoology; Literature of any one of the following languages: Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santhali, Sindhi, Tamil, Telugu, Urdu and English.",
+      "plainSummary": "You choose one optional subject and write two three-hour papers in it (250 marks each). Together they are 500 of the 1,750 written marks — a large share — so choose a subject you can study deeply for a long time.",
+      "preparationApproach": "Choose based on genuine interest, your academic background, availability of guidance and books, and overlap with GS. Read the subject's detailed syllabus in the notification before deciding, and attempt a few previous questions to see whether you enjoy the subject's style.",
+      "gapNote": "The detailed syllabus for each of the 48 optional subjects is long and is not bundled in this build. Import the syllabus of your chosen optional as a content pack (see Content & Sources), using the text from the current UPSC notification.",
+      "status": "gap",
+      "sections": []
+    },
+    {
+      "id": "interview",
+      "stage": "interview",
+      "code": "INTERVIEW",
+      "title": "Personality Test (Interview)",
+      "order": 100,
+      "marks": 275,
+      "isQualifying": false,
+      "officialPreamble": "The candidate will be interviewed by a Board who will have before them a record of his career. He will be asked questions on matters of general interest. The object of the interview is to assess the personal suitability of the candidate for a career in public service by a Board of competent and unbiased observers. The test is intended to judge the mental calibre of a candidate. In broad terms this is really an assessment of not only his intellectual qualities but also social traits and his interest in current affairs. Some of the qualities to be judged are mental alertness, critical powers of assimilation, clear and logical exposition, balance of judgement, variety and depth of interest, ability for social cohesion and leadership, intellectual and moral integrity.",
+      "plainSummary": "A conversation of roughly half an hour with a board, worth 275 marks. It isn't a quiz on facts; the board wants to see how you think, how balanced your judgement is, and whether you are suited to public service. Questions often start from your Detailed Application Form: education, hometown, hobbies, work experience.",
+      "preparationApproach": "Know your application form thoroughly, form balanced views on current issues, and practise speaking calmly and honestly — including saying ‘I don't know’ when that's true. Mock interviews with honest feedback are useful.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "interview.qualities",
+          "title": "Qualities the board looks for",
+          "topics": [
+            {
+              "id": "interview.alertness",
+              "officialText": "Mental alertness.",
+              "plainExplanation": "Understanding questions quickly and responding sensibly.",
+              "preparationFocus": "Listen to the full question, pause briefly, then answer directly."
+            },
+            {
+              "id": "interview.assimilation",
+              "officialText": "Critical powers of assimilation.",
+              "plainExplanation": "Taking in new information and evaluating it critically rather than repeating it.",
+              "preparationFocus": "When you read news, practise asking ‘what is the other side?’ and ‘what evidence supports this?’.",
+              "keyTerms": [{ "term": "Assimilation", "meaning": "Absorbing and understanding new information." }]
+            },
+            {
+              "id": "interview.exposition",
+              "officialText": "Clear and logical exposition.",
+              "plainExplanation": "Explaining your thoughts in an organised, easy-to-follow way.",
+              "preparationFocus": "Use simple structure: your view, two reasons, a balancing point.",
+              "keyTerms": [{ "term": "Exposition", "meaning": "A clear explanation of an idea." }]
+            },
+            {
+              "id": "interview.judgement",
+              "officialText": "Balance of judgement.",
+              "plainExplanation": "Weighing different sides fairly and avoiding extreme positions.",
+              "preparationFocus": "Prepare balanced views on contested issues; acknowledge trade-offs."
+            },
+            {
+              "id": "interview.interests",
+              "officialText": "Variety and depth of interest.",
+              "plainExplanation": "Having genuine interests and knowing them well.",
+              "preparationFocus": "Only list hobbies you can discuss in depth."
+            },
+            {
+              "id": "interview.leadership",
+              "officialText": "Ability for social cohesion and leadership.",
+              "plainExplanation": "Working well with diverse people and guiding others toward shared goals.",
+              "preparationFocus": "Have real examples from college, work or community."
+            },
+            {
+              "id": "interview.integrity",
+              "officialText": "Intellectual and moral integrity.",
+              "plainExplanation": "Being honest about what you know and acting on sound principles.",
+              "preparationFocus": "Never bluff. Admitting a gap in knowledge is better than inventing an answer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

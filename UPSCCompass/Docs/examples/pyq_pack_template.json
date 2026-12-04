@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "packId": "my.pyq.prelims-2024",
+  "title": "Prelims 2024 GS Paper I (verified by me)",
+  "description": "Replace every placeholder below with verbatim text from the official UPSC question paper.",
+  "source": {
+    "title": "Civil Services (Preliminary) Examination 2024 – General Studies Paper I, Question Paper",
+    "publisher": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/examinations/previous-question-papers",
+    "accessed": "YYYY-MM-DD"
+  },
+  "questions": [
+    {
+      "id": "pyq-2024-pre-gs1-q001",
+      "origin": "pyq",
+      "year": 2024,
+      "stage": "prelims",
+      "paperCode": "PRE-GS1",
+      "questionNumber": 1,
+      "type": "mcq",
+      "subject": "Polity",
+      "topicIds": ["pre.gs1.polity"],
+      "text": "REPLACE WITH THE VERBATIM QUESTION TEXT",
+      "options": ["(a) REPLACE", "(b) REPLACE", "(c) REPLACE", "(d) REPLACE"],
+      "correctOptionIndex": 0,
+      "answerKeySource": {
+        "title": "UPSC official answer key, CSE (Prelims) 2024, GS Paper I (Series A)",
+        "publisher": "Union Public Service Commission"
+      },
+      "explanation": "Your own explanation, if you have one.",
+      "explanationStatus": "userCreated",
+      "status": "verified"
+    }
+  ]
+}

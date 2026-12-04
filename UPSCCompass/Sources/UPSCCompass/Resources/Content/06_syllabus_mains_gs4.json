@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.syllabus.mains-gs4",
+  "title": "Official syllabus — Mains GS Paper IV",
+  "description": "Ethics, Integrity and Aptitude.",
+  "source": {
+    "title": "Civil Services Examination Notification — Appendix I: Scheme and Syllabus of Examination",
+    "publisher": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/examinations/active-exams",
+    "note": "Official wording transcribed from recent CSE notifications; explanations are editorial."
+  },
+  "papers": [
+    {
+      "id": "mains-gs4",
+      "stage": "mains",
+      "code": "MAINS-GS4",
+      "title": "General Studies IV — Ethics, Integrity and Aptitude",
+      "order": 80,
+      "marks": 250,
+      "durationHours": 3,
+      "isQualifying": false,
+      "officialPreamble": "This paper will include questions to test the candidates' attitude and approach to issues relating to integrity, probity in public life and his problem solving approach to various issues and conflicts faced by him in dealing with society. Questions may utilise the case study approach to determine these aspects. The following broad areas will be covered.",
+      "plainSummary": "A paper on ethical reasoning in public life. Section A asks about concepts (values, attitude, emotional intelligence, thinkers); Section B gives case studies — real-world dilemmas where you must reason through a fair, lawful and practical course of action.",
+      "preparationApproach": "Learn the vocabulary precisely, but focus on application. Build a small bank of examples from administrators, reformers and your own life. For case studies, practise a consistent method: stakeholders → ethical issues → options with pros and cons → chosen course with justification.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "mains-gs4.main",
+          "title": "Broad areas",
+          "topics": [
+            {
+              "id": "mains.gs4.ethics.human",
+              "officialText": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics in private and public relationships. Human Values — lessons from the lives and teachings of great leaders, reformers and administrators; role of family, society and educational institutions in inculcating values.",
+              "plainExplanation": "What ethics is, what shapes our moral choices and what follows from them; different angles of ethics; how ethics differs in personal versus public roles; and how people learn values — from great figures, family, community and schools.",
+              "preparationFocus": "Define terms clearly, then illustrate with examples. Prepare short, accurate anecdotes about a handful of leaders, reformers and administrators.",
+              "keyTerms": [
+                { "term": "Determinants of ethics", "meaning": "Factors that shape moral behaviour: upbringing, religion, culture, law, conscience, social pressure." },
+                { "term": "Inculcating", "meaning": "Teaching and instilling, through repetition and example." }
+              ]
+            },
+            {
+              "id": "mains.gs4.attitude",
+              "officialText": "Attitude: content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion.",
+              "plainExplanation": "What attitudes are (our evaluations of people, things and ideas), their parts (thinking, feeling, acting), what they do for us, how they shape behaviour, and how others can change them.",
+              "preparationFocus": "Use the ABC model (affective, behavioural, cognitive) and examples like behaviour-change campaigns for cleanliness or vaccination.",
+              "keyTerms": [{ "term": "Persuasion", "meaning": "Changing someone's attitude or behaviour through communication rather than force." }]
+            },
+            {
+              "id": "mains.gs4.aptitude",
+              "officialText": "Aptitude and foundational values for Civil Service, integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections.",
+              "plainExplanation": "The natural ability and core values a civil servant needs: honesty, fairness, political neutrality, facts over bias, commitment to service, and care for the vulnerable.",
+              "preparationFocus": "Distinguish closely related terms (impartiality vs non-partisanship; empathy vs sympathy vs compassion) and show each in action.",
+              "keyTerms": [
+                { "term": "Integrity", "meaning": "Consistency between one's values, words and actions, especially when no one is watching." },
+                { "term": "Non-partisanship", "meaning": "Not taking political sides in carrying out official duties." },
+                { "term": "Aptitude", "meaning": "Natural ability or suitability for a type of work." }
+              ]
+            },
+            {
+              "id": "mains.gs4.ei",
+              "officialText": "Emotional intelligence — concepts, and their utilities and application in administration and governance.",
+              "plainExplanation": "The ability to understand and manage your own emotions and recognise and respond well to others', and why that matters for administrators.",
+              "preparationFocus": "Know a standard model (self-awareness, self-regulation, motivation, empathy, social skills) and apply it to situations like crisis management or handling a protest.",
+              "keyTerms": [{ "term": "Emotional intelligence", "meaning": "Skill in perceiving, understanding and managing emotions in oneself and others." }]
+            },
+            {
+              "id": "mains.gs4.thinkers",
+              "officialText": "Contributions of moral thinkers and philosophers from India and world.",
+              "plainExplanation": "Key ideas of moral thinkers — e.g. the Buddha, Mahavira, Kautilya, Gandhi, Ambedkar, Vivekananda, Socrates, Aristotle, Kant, Bentham and Mill, Rawls — and how their ideas apply to public life.",
+              "preparationFocus": "For each thinker, know one or two core ideas accurately and one way to apply them to administration."
+            },
+            {
+              "id": "mains.gs4.public",
+              "officialText": "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; strengthening of ethical and moral values in governance; ethical issues in international relations and funding; corporate governance.",
+              "plainExplanation": "The values expected in public service and where things fall short; dilemmas officials and companies face; how laws, rules and conscience guide decisions; holding officials accountable; improving ethics in governance; ethics in foreign affairs and aid; and ethics in company management.",
+              "preparationFocus": "Use reports such as the Second ARC's report on ethics in governance, conduct rules, and examples of corporate governance failures and reforms.",
+              "keyTerms": [
+                { "term": "Ethical dilemma", "meaning": "A situation where two or more duties or values conflict and you cannot fully satisfy all of them." },
+                { "term": "Corporate governance", "meaning": "The rules and practices by which companies are directed and held accountable to shareholders and society." }
+              ]
+            },
+            {
+              "id": "mains.gs4.probity",
+              "officialText": "Probity in Governance: Concept of public service; Philosophical basis of governance and probity; Information sharing and transparency in government, Right to Information, Codes of Ethics, Codes of Conduct, Citizen's Charters, Work culture, Quality of service delivery, Utilization of public funds, challenges of corruption.",
+              "plainExplanation": "Probity means complete honesty and uprightness. This area covers why public service exists, tools for openness (RTI, codes, charters), building a good work culture and service quality, using public money properly, and tackling corruption.",
+              "preparationFocus": "Know the difference between a code of ethics (values) and a code of conduct (specific rules). Use examples of service-delivery reforms.",
+              "keyTerms": [{ "term": "Probity", "meaning": "Strict honesty and adherence to the highest principles." }]
+            },
+            {
+              "id": "mains.gs4.cases",
+              "officialText": "Case Studies on above issues.",
+              "plainExplanation": "Practical dilemmas based on the themes above, where you must decide and justify what to do.",
+              "preparationFocus": "Practise case studies weekly in the final months. Good answers identify stakeholders, name the values in conflict, weigh realistic options and choose a course that is lawful, compassionate and implementable.",
+              "example": "A district officer is pressured to approve a project quickly while local residents raise safety concerns. A strong answer considers legal requirements, public interest, transparency and a timeline that respects due process."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

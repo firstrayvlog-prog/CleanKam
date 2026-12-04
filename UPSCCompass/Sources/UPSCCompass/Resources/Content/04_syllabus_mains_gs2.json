@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.syllabus.mains-gs2",
+  "title": "Official syllabus — Mains GS Paper II",
+  "description": "Governance, Constitution, Polity, Social Justice and International relations.",
+  "source": {
+    "title": "Civil Services Examination Notification — Appendix I: Scheme and Syllabus of Examination",
+    "publisher": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/examinations/active-exams",
+    "note": "Official wording transcribed from recent CSE notifications; explanations are editorial."
+  },
+  "papers": [
+    {
+      "id": "mains-gs2",
+      "stage": "mains",
+      "code": "MAINS-GS2",
+      "title": "General Studies II",
+      "order": 60,
+      "marks": 250,
+      "durationHours": 3,
+      "isQualifying": false,
+      "officialPreamble": "General Studies-II: Governance, Constitution, Polity, Social Justice and International relations.",
+      "plainSummary": "Descriptive answers on the Constitution and how institutions work, governance and welfare, and India's foreign relations. It is closely tied to current affairs.",
+      "preparationApproach": "Anchor every answer in the Constitution, a law, a Supreme Court judgment or a committee report — then bring in a current example. Keep a running file of important judgments, bills and reports (e.g. Second Administrative Reforms Commission) mapped to these syllabus lines.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "mains-gs2.constitution",
+          "title": "Constitution and polity",
+          "topics": [
+            {
+              "id": "mains.gs2.constitution",
+              "officialText": "Indian Constitution — historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+              "plainExplanation": "Where the Constitution came from (colonial Acts, the freedom movement, the Constituent Assembly), how it has changed, its main features, important amendments and provisions, and the ‘basic structure’ that Parliament cannot destroy.",
+              "preparationFocus": "Know the Government of India Acts (1919, 1935), the Constituent Assembly's debates on key issues, landmark amendments (e.g. 42nd, 44th, 73rd, 74th, 101st), and the basic structure doctrine from Kesavananda Bharati (1973).",
+              "keyTerms": [
+                { "term": "Historical underpinnings", "meaning": "The historical foundations and influences that shaped the Constitution." },
+                { "term": "Basic structure", "meaning": "A judicial doctrine that Parliament's amending power cannot alter the Constitution's essential features, such as judicial review, federalism and secularism." }
+              ],
+              "relatedNoteIds": ["note-polity-constitution-why-how", "note-polity-fundamental-rights"]
+            },
+            {
+              "id": "mains.gs2.federalism",
+              "officialText": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+              "plainExplanation": "Who does what between the Centre and the States, the tensions in India's federal system, and how powers and money are passed down to panchayats and municipalities — and why that has been hard.",
+              "preparationFocus": "Cover the Seventh Schedule, Finance Commission, GST Council, Governor's role, inter-state disputes, and the 73rd/74th Amendments. For local bodies, the ‘3 Fs’ — funds, functions, functionaries — is a useful framework.",
+              "keyTerms": [
+                { "term": "Federal structure", "meaning": "A system where power is constitutionally divided between a central government and state governments." },
+                { "term": "Devolution", "meaning": "Transferring powers, responsibilities and funds from a higher level of government to a lower one." }
+              ],
+              "relatedNoteIds": ["note-polity-federalism"]
+            },
+            {
+              "id": "mains.gs2.separation",
+              "officialText": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+              "plainExplanation": "How the legislature, executive and judiciary keep each other in check, and which mechanisms settle disputes — courts, tribunals, alternative dispute resolution.",
+              "preparationFocus": "Discuss judicial activism versus restraint, ordinances, tribunals, Lok Adalats and arbitration. Use examples where the balance between organs was debated.",
+              "keyTerms": [{ "term": "Separation of powers", "meaning": "Dividing government functions among separate organs so no single organ holds all power." }]
+            },
+            {
+              "id": "mains.gs2.comparison",
+              "officialText": "Comparison of the Indian constitutional scheme with that of other countries.",
+              "plainExplanation": "How India's constitutional design compares with others — for example the UK, USA, Canada, Australia, France or Germany.",
+              "preparationFocus": "Compare specific features: parliamentary vs presidential system, judicial review, federalism, amendment procedure, emergency powers."
+            },
+            {
+              "id": "mains.gs2.parliament",
+              "officialText": "Parliament and State legislatures — structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+              "plainExplanation": "How Parliament and state assemblies are organised and work day to day, their special powers and privileges, and current concerns such as disruptions or fewer sitting days.",
+              "preparationFocus": "Cover committees, question hour, zero hour, money bills, anti-defection law, legislative privileges and debates on legislative productivity.",
+              "keyTerms": [{ "term": "Privileges", "meaning": "Special rights and immunities of legislators and legislatures so they can work without obstruction." }]
+            },
+            {
+              "id": "mains.gs2.executive",
+              "officialText": "Structure, organization and functioning of the Executive and the Judiciary — Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+              "plainExplanation": "How government ministries and the court system are organised and work, and how interest groups and associations influence politics.",
+              "preparationFocus": "Include judicial appointments, pendency and reforms; the Cabinet system; and the role of pressure groups such as trade unions, farmer bodies and industry associations.",
+              "keyTerms": [{ "term": "Pressure groups", "meaning": "Organised groups that try to influence public policy without contesting elections." }]
+            },
+            {
+              "id": "mains.gs2.rpa",
+              "officialText": "Salient features of the Representation of People's Act.",
+              "plainExplanation": "The main provisions of the Representation of the People Acts of 1950 and 1951, which govern electoral rolls, conduct of elections, qualifications and disqualifications, and electoral offences.",
+              "preparationFocus": "Know disqualification on conviction, election petitions, corrupt practices, and current electoral reform debates.",
+              "keyTerms": [{ "term": "Representation of the People Act", "meaning": "Laws made by Parliament (1950 and 1951) to run elections to Parliament and state legislatures." }]
+            },
+            {
+              "id": "mains.gs2.constitutionalbodies",
+              "officialText": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+              "plainExplanation": "Bodies created by the Constitution itself — like the Election Commission, UPSC, CAG, Finance Commission — and how their members are appointed and what they do.",
+              "preparationFocus": "For each body: article, composition, appointment, removal, functions, and current issues about independence.",
+              "keyTerms": [{ "term": "Constitutional body", "meaning": "An institution established directly by the Constitution, which only a constitutional amendment can abolish." }]
+            },
+            {
+              "id": "mains.gs2.statutory",
+              "officialText": "Statutory, regulatory and various quasi-judicial bodies.",
+              "plainExplanation": "Bodies created by ordinary laws (statutory), those that regulate sectors (regulatory), and those that can decide disputes somewhat like courts (quasi-judicial) — e.g. NHRC, CVC, Lokpal, SEBI, TRAI, NGT.",
+              "preparationFocus": "Group bodies by purpose and evaluate effectiveness: independence, powers, vacancies, compliance with their orders.",
+              "keyTerms": [
+                { "term": "Statutory body", "meaning": "Created by an Act of Parliament or a state legislature." },
+                { "term": "Quasi-judicial", "meaning": "Having some court-like powers, such as hearing parties and passing orders, without being a court." }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mains-gs2.governance",
+          "title": "Governance and social justice",
+          "topics": [
+            {
+              "id": "mains.gs2.policies",
+              "officialText": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+              "plainExplanation": "Major government programmes in different sectors, and what goes right or wrong in how they are designed and carried out.",
+              "preparationFocus": "For a scheme, know its objective, design, implementation gaps and evidence of outcomes. Use a framework: targeting, funding, capacity, monitoring, convergence.",
+              "keyTerms": [{ "term": "Design and implementation", "meaning": "Design is what a policy intends and how it is structured; implementation is how it is actually carried out on the ground." }]
+            },
+            {
+              "id": "mains.gs2.development",
+              "officialText": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+              "plainExplanation": "Beyond government, many actors shape development: non-governmental organisations, self-help groups, cooperatives, donors and charities. This asks about their roles, strengths and problems.",
+              "preparationFocus": "Use examples like SHG–bank linkage, and debates on NGO regulation and foreign funding.",
+              "keyTerms": [
+                { "term": "Development industry", "meaning": "The network of organisations, funding and professionals working on development projects." },
+                { "term": "SHG", "meaning": "Self-help group: a small group, often of women, that saves together and accesses credit collectively." }
+              ]
+            },
+            {
+              "id": "mains.gs2.welfare",
+              "officialText": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+              "plainExplanation": "Schemes, laws and institutions for groups such as Scheduled Castes and Tribes, women, children, older people, persons with disabilities and minorities — and how well they work.",
+              "preparationFocus": "Pair each group with its key law, commission and flagship scheme. ‘Performance’ means you should use evidence where available.",
+              "keyTerms": [{ "term": "Vulnerable sections", "meaning": "Groups at higher risk of deprivation or discrimination." }]
+            },
+            {
+              "id": "mains.gs2.social",
+              "officialText": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+              "plainExplanation": "Problems and reforms in health care, education and skills.",
+              "preparationFocus": "Know the National Education Policy 2020, health system structure, financing, and learning-outcome and health-outcome data from named surveys."
+            },
+            {
+              "id": "mains.gs2.poverty",
+              "officialText": "Issues relating to poverty and hunger.",
+              "plainExplanation": "Causes, measurement and remedies of poverty and hunger, including malnutrition.",
+              "preparationFocus": "Cover multidimensional poverty, food security law, nutrition programmes and debates on measurement.",
+              "keyTerms": [{ "term": "Hunger", "meaning": "Not getting enough food energy; in policy it also covers undernutrition, stunting and micronutrient deficiency." }]
+            },
+            {
+              "id": "mains.gs2.transparency",
+              "officialText": "Important aspects of governance, transparency and accountability, e-governance — applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+              "plainExplanation": "What good governance means; making government open and answerable; using technology to deliver services; and tools like citizens' charters and the Right to Information.",
+              "preparationFocus": "Use concrete e-governance examples and evaluate them (successes and limits). Link to RTI, social audits, grievance redressal.",
+              "keyTerms": [
+                { "term": "Accountability", "meaning": "Being answerable for decisions and results, with consequences for failure." },
+                { "term": "Citizens' charter", "meaning": "A public commitment by an organisation about the standard and timeliness of its services and how to complain." }
+              ]
+            },
+            {
+              "id": "mains.gs2.civilservices",
+              "officialText": "Role of civil services in a democracy.",
+              "plainExplanation": "What civil servants do in a democratic system: implement policy, advise ministers, stay neutral, and serve citizens — and the reforms debated.",
+              "preparationFocus": "Discuss neutrality vs commitment, lateral entry, capacity building (e.g. Mission Karmayogi), and accountability."
+            }
+          ]
+        },
+        {
+          "id": "mains-gs2.ir",
+          "title": "International relations",
+          "topics": [
+            {
+              "id": "mains.gs2.neighbourhood",
+              "officialText": "India and its neighborhood — relations.",
+              "plainExplanation": "India's relations with countries around it: Pakistan, China, Nepal, Bhutan, Bangladesh, Sri Lanka, Myanmar, Afghanistan, Maldives and others.",
+              "preparationFocus": "For each, track cooperation (trade, connectivity, energy) and friction (borders, water, security), and India's policy frameworks such as ‘Neighbourhood First’."
+            },
+            {
+              "id": "mains.gs2.groupings",
+              "officialText": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+              "plainExplanation": "Agreements and groupings India is part of — or that affect it even if India is not a member.",
+              "preparationFocus": "Cover groupings such as BRICS, SCO, Quad, G20, BIMSTEC, ASEAN-related forums, and major trade agreements."
+            },
+            {
+              "id": "mains.gs2.policies.developed",
+              "officialText": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+              "plainExplanation": "How other countries' decisions — on trade, visas, energy, conflict — affect India, and the role and concerns of Indians living abroad.",
+              "preparationFocus": "Use current examples: tariffs, migration rules, sanctions, remittances.",
+              "keyTerms": [{ "term": "Diaspora", "meaning": "People of Indian origin living outside India." }]
+            },
+            {
+              "id": "mains.gs2.institutions",
+              "officialText": "Important International institutions, agencies and fora — their structure, mandate.",
+              "plainExplanation": "How organisations like the UN and its agencies, WTO, IMF, World Bank and WHO are organised and what they are meant to do.",
+              "preparationFocus": "Know structure and mandate, then India's stake: reform debates (e.g. UN Security Council), disputes and cooperation.",
+              "keyTerms": [{ "term": "Mandate", "meaning": "The official purpose and powers given to an organisation." }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

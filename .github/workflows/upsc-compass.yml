@@ -1,0 +1,29 @@
+name: UPSC Compass (macOS)
+
+on:
+  push:
+    paths:
+      - "UPSCCompass/**"
+      - ".github/workflows/upsc-compass.yml"
+  pull_request:
+    paths:
+      - "UPSCCompass/**"
+      - ".github/workflows/upsc-compass.yml"
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: UPSCCompass
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate content packs
+        run: python3 Tools/validate_content.py
+      - name: Show toolchain
+        run: swift --version
+      - name: Build
+        run: swift build
+      - name: Test
+        run: swift test

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "packId": "bundled.syllabus.mains-gs1",
+  "title": "Official syllabus — Mains GS Paper I",
+  "description": "Indian Heritage and Culture, History and Geography of the World and Society.",
+  "source": {
+    "title": "Civil Services Examination Notification — Appendix I: Scheme and Syllabus of Examination",
+    "publisher": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/examinations/active-exams",
+    "note": "Official wording transcribed from recent CSE notifications; explanations are editorial."
+  },
+  "papers": [
+    {
+      "id": "mains-gs1",
+      "stage": "mains",
+      "code": "MAINS-GS1",
+      "title": "General Studies I",
+      "order": 50,
+      "marks": 250,
+      "durationHours": 3,
+      "isQualifying": false,
+      "officialPreamble": "General Studies-I: Indian Heritage and Culture, History and Geography of the World and Society.",
+      "plainSummary": "Descriptive answers on Indian culture, modern Indian and world history, Indian society, and physical and human geography. In recent years the paper has had 20 compulsory questions (10 of 150 words, 10 of 250 words).",
+      "preparationApproach": "Prelims covers much of the factual base; Mains asks you to explain, analyse and connect. Practise answers that use examples, a map or diagram where helpful, and a balanced conclusion. Society questions reward current examples and data.",
+      "status": "reference",
+      "sections": [
+        {
+          "id": "mains-gs1.culture",
+          "title": "Indian heritage and culture",
+          "topics": [
+            {
+              "id": "mains.gs1.culture",
+              "officialText": "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times.",
+              "plainExplanation": "The most important features of India's arts (painting, sculpture, music, dance, theatre), literature and buildings across history — and what they tell us about society and belief at the time.",
+              "preparationFocus": "Organise by theme rather than period: temple styles, cave architecture, Indo-Islamic architecture, painting schools, classical and folk dances, Bhakti and Sufi literature. Be ready to compare and to explain significance, not only describe.",
+              "includes": ["Harappan and Mauryan art", "Rock-cut caves, stupas, temple architecture (Nagara, Dravida, Vesara)", "Indo-Islamic and Mughal architecture", "Painting, music and dance traditions", "Classical and regional literature"],
+              "boundary": "‘Salient aspects’: major features and representative examples, not encyclopaedic lists.",
+              "example": "A question might ask how the Bhakti movement influenced regional literature, or what distinguishes Dravida temples from Nagara temples.",
+              "keyTerms": [{ "term": "Salient", "meaning": "Most noticeable or important." }],
+              "relatedNoteIds": ["note-art-temple-architecture"]
+            }
+          ]
+        },
+        {
+          "id": "mains-gs1.history",
+          "title": "Modern Indian history and world history",
+          "topics": [
+            {
+              "id": "mains.gs1.modern",
+              "officialText": "Modern Indian history from about the middle of the eighteenth century until the present — significant events, personalities, issues.",
+              "plainExplanation": "Indian history from around 1750 (the decline of Mughal power and rise of the East India Company) to today: what happened, who shaped it, and the big issues involved.",
+              "preparationFocus": "Go beyond dates: explain causes and consequences, and assess people's contributions. ‘Until the present’ technically extends past 1947, overlapping with the next two items.",
+              "includes": ["British expansion and colonial economy", "Social and religious reform movements", "Revolt of 1857", "Constitutional developments under British rule"],
+              "keyTerms": [{ "term": "Personalities", "meaning": "Individuals whose role was significant: leaders, reformers, thinkers." }]
+            },
+            {
+              "id": "mains.gs1.freedom",
+              "officialText": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+              "plainExplanation": "The phases of India's independence movement and the people and regions that contributed to it — not only the best-known national leaders.",
+              "preparationFocus": "Know the phases (moderate, extremist, Gandhian mass movements, revolutionary streams, final phase) and prepare regional examples: tribal and peasant movements, women's participation, contributions from the South, North-East and other regions.",
+              "boundary": "‘From different parts of the country’ is a hint to avoid a narrow, single-region view.",
+              "example": "Questions have asked about the role of women, peasants or regional movements in the freedom struggle."
+            },
+            {
+              "id": "mains.gs1.postindependence",
+              "officialText": "Post-independence consolidation and reorganization within the country.",
+              "plainExplanation": "How India held itself together after 1947: integrating princely states, reorganising states on linguistic lines, and dealing with early challenges to unity.",
+              "preparationFocus": "Cover integration of princely states, linguistic reorganisation (States Reorganisation Commission, 1956 Act), and later state formation. NCERT Class XII Politics in India since Independence is a good base.",
+              "keyTerms": [{ "term": "Consolidation", "meaning": "Strengthening national unity and institutions after independence." }]
+            },
+            {
+              "id": "mains.gs1.world",
+              "officialText": "History of the world will include events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc. — their forms and effect on the society.",
+              "plainExplanation": "World history from the 1700s: the Industrial Revolution, the two World Wars, how borders were redrawn, how colonies were made and later freed, and the big political ideas (communism, capitalism, socialism) — and how all these changed societies.",
+              "preparationFocus": "Focus on causes, consequences and comparisons. A thematic approach works well: revolutions (American, French, Russian), nationalism and unification, imperialism, the World Wars, the Cold War and decolonisation.",
+              "includes": ["Industrial Revolution", "American, French and Russian revolutions", "World Wars I and II", "Colonisation and decolonisation in Asia and Africa", "Communism, capitalism, socialism"],
+              "boundary": "‘Effect on the society’ is the core; detailed military history is rarely needed.",
+              "keyTerms": [
+                { "term": "Redrawal of national boundaries", "meaning": "How borders were changed — after wars, by treaties or by partition." },
+                { "term": "Decolonization", "meaning": "The process by which colonies became independent, mainly after 1945." }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mains-gs1.society",
+          "title": "Indian society",
+          "topics": [
+            {
+              "id": "mains.gs1.society.features",
+              "officialText": "Salient features of Indian Society, Diversity of India.",
+              "plainExplanation": "What makes Indian society distinctive — family, caste, religion, language, region, tribe — and how its diversity coexists with unity.",
+              "preparationFocus": "Use NCERT Class XII Sociology (Indian Society) for concepts. Pair each concept with a current example.",
+              "keyTerms": [{ "term": "Diversity", "meaning": "Variety in religion, language, caste, ethnicity, region and culture." }],
+              "relatedNoteIds": ["note-soc-indian-society"]
+            },
+            {
+              "id": "mains.gs1.society.women",
+              "officialText": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+              "plainExplanation": "Several social issues bundled together: women's roles and movements; population growth and structure; poverty and development; and the growth of cities. For each, you need the problems and possible solutions.",
+              "preparationFocus": "This item asks for ‘problems and remedies’, so answers should be balanced and solution-oriented. Keep data from recent government surveys and reports ready (with the source named).",
+              "includes": ["Women's participation, women's movements and organisations", "Population growth, demographic dividend, ageing", "Poverty and its dimensions", "Urbanisation: slums, migration, urban planning"]
+            },
+            {
+              "id": "mains.gs1.society.globalization",
+              "officialText": "Effects of globalization on Indian society.",
+              "plainExplanation": "How increased global connections — trade, media, migration, technology — have changed Indian families, culture, jobs and values.",
+              "preparationFocus": "Cover positive and negative effects: culture, consumption, family structure, employment, inequality, identity.",
+              "keyTerms": [{ "term": "Globalization", "meaning": "Growing integration of economies and societies through trade, investment, technology and the movement of people and ideas." }]
+            },
+            {
+              "id": "mains.gs1.society.empowerment",
+              "officialText": "Social empowerment, communalism, regionalism & secularism.",
+              "plainExplanation": "How marginalised groups gain power over their lives; conflicts based on religion (communalism) and region (regionalism); and India's approach to religion and the state (secularism).",
+              "preparationFocus": "Define each term carefully — they are often confused. Indian secularism is usually described as ‘principled distance’ rather than strict separation.",
+              "keyTerms": [
+                { "term": "Communalism", "meaning": "Political mobilisation or hostility based on religious identity." },
+                { "term": "Regionalism", "meaning": "Loyalty to a region, which can be a healthy demand for development or a divisive force." },
+                { "term": "Secularism", "meaning": "The state does not favour any religion; in India, it can engage with religions to protect equality and rights." }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mains-gs1.geography",
+          "title": "Geography of the world and India",
+          "topics": [
+            {
+              "id": "mains.gs1.geo.physical",
+              "officialText": "Salient features of world's physical geography.",
+              "plainExplanation": "The main facts and processes of physical geography: Earth's structure, landforms, climate, oceans and their interactions.",
+              "preparationFocus": "Use NCERT Class XI Fundamentals of Physical Geography. Practise diagrams — they save words and earn marks.",
+              "relatedNoteIds": ["note-geo-interior-earth"]
+            },
+            {
+              "id": "mains.gs1.geo.resources",
+              "officialText": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+              "plainExplanation": "Where important resources (minerals, energy, water, forests) are found, and why industries of each kind are located where they are.",
+              "preparationFocus": "Learn location factors (raw material, market, labour, power, transport, policy) and apply them to examples like iron and steel, textiles, IT services or semiconductors.",
+              "keyTerms": [
+                { "term": "Primary sector", "meaning": "Activities that extract natural resources: farming, fishing, mining, forestry." },
+                { "term": "Secondary sector", "meaning": "Manufacturing and construction." },
+                { "term": "Tertiary sector", "meaning": "Services: trade, transport, finance, IT, education, health." }
+              ]
+            },
+            {
+              "id": "mains.gs1.geo.phenomena",
+              "officialText": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location — changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+              "plainExplanation": "Natural events like earthquakes, tsunamis, volcanoes and cyclones — why they happen and where — plus how important features such as lakes, rivers, glaciers and ice caps, and plants and animals, are changing, and what that change means.",
+              "preparationFocus": "Explain mechanisms (plate tectonics, cyclone formation) with diagrams, then connect to current changes: glacier retreat, shrinking lakes, coral bleaching. This topic overlaps with disaster management in GS III.",
+              "keyTerms": [
+                { "term": "Geophysical phenomena", "meaning": "Natural processes of the solid Earth, oceans and atmosphere." },
+                { "term": "Ice-caps", "meaning": "Large masses of ice covering land, such as in Greenland and Antarctica." }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

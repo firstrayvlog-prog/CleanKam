@@ -1,0 +1,2 @@
+id,origin,year,stage,paperCode,questionNumber,type,subject,topicIds,text,optionA,optionB,optionC,optionD,answer,answerKeySource,explanation,marks,wordLimit,status
+pyq-2024-pre-gs1-q001,pyq,2024,prelims,PRE-GS1,1,mcq,Polity,pre.gs1.polity,REPLACE WITH VERBATIM QUESTION TEXT,(a) REPLACE,(b) REPLACE,(c) REPLACE,(d) REPLACE,A,"UPSC official answer key, CSE (Prelims) 2024, GS Paper I",,,,verified
