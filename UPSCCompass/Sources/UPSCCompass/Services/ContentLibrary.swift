@@ -213,9 +213,12 @@ final class ContentLibrary {
         guard !q.isEmpty else { return orderedTopics }
         return orderedTopics.filter { ref in
             let t = ref.topic
-            let haystack = [t.officialText, t.plainExplanation, t.preparationFocus, t.example ?? "", t.boundary ?? "",
-                            ref.section.title, ref.paper.title]
-                + (t.includes ?? []) + (t.keyTerms ?? []).flatMap { [$0.term, $0.meaning] }
+            var haystack: [String] = [t.officialText, t.plainExplanation, t.preparationFocus,
+                                      ref.section.title, ref.paper.title]
+            if let example = t.example { haystack.append(example) }
+            if let boundary = t.boundary { haystack.append(boundary) }
+            haystack += t.includes ?? []
+            for term in t.keyTerms ?? [] { haystack += [term.term, term.meaning] }
             return haystack.contains { $0.localizedStandardContains(q) }
         }
     }
@@ -223,15 +226,21 @@ final class ContentLibrary {
     static func matches(_ q: Question, query: String) -> Bool {
         let query = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !query.isEmpty else { return true }
-        let haystack = [q.text, q.subject, q.explanation ?? "", q.modelAnswerGuidance ?? "", q.year.map(String.init) ?? ""]
-            + (q.options ?? []) + (q.tags ?? [])
+        var haystack: [String] = [q.text, q.subject]
+        if let explanation = q.explanation { haystack.append(explanation) }
+        if let guidance = q.modelAnswerGuidance { haystack.append(guidance) }
+        if let year = q.year { haystack.append(String(year)) }
+        haystack += q.options ?? []
+        haystack += q.tags ?? []
         return haystack.contains { $0.localizedStandardContains(query) }
     }
 
     static func matches(_ n: StudyNote, query: String) -> Bool {
         let query = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !query.isEmpty else { return true }
-        var haystack = [n.title, n.subject, n.summary, n.ncertBook ?? "", n.chapter ?? ""]
+        var haystack: [String] = [n.title, n.subject, n.summary]
+        if let book = n.ncertBook { haystack.append(book) }
+        if let chapter = n.chapter { haystack.append(chapter) }
         haystack += (n.keyConcepts ?? []).flatMap { [$0.title, $0.detail] }
         haystack += (n.definitions ?? []).flatMap { [$0.term, $0.meaning] }
         haystack += (n.facts ?? []).map(\.text)
