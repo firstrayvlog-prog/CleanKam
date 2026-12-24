@@ -1,0 +1,146 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function uid() { return request.auth.uid; }
+    function officePath() { return /databases/$(db)/documents/config/office; }
+    function isAdmin() {
+      return signedIn() && exists(officePath()) && get(officePath()).data.ownerUid == uid();
+    }
+    function hasProfile() { return exists(/databases/$(db)/documents/users/$(uid())); }
+
+    // Office details are public. The first signed-in person to create this
+    // document becomes the office; nobody can take it over afterwards.
+    match /config/office {
+      function validOffice(d) {
+        return d.keys().hasOnly(['ownerUid','name','phone','whatsapp','address','commissionPct'])
+          && d.ownerUid is string && d.name is string && d.name.size() <= 80
+          && d.phone is string && d.phone.size() <= 15
+          && d.whatsapp is string && d.whatsapp.size() <= 15
+          && d.address is string && d.address.size() <= 300
+          && d.commissionPct is number && d.commissionPct >= 0 && d.commissionPct <= 10;
+      }
+      allow read: if true;
+      allow create: if signedIn() && request.resource.data.ownerUid == uid() && validOffice(request.resource.data);
+      allow update: if isAdmin() && request.resource.data.ownerUid == resource.data.ownerUid && validOffice(request.resource.data);
+    }
+
+    // Names and phone numbers: only the person and the office.
+    match /users/{id} {
+      allow read: if signedIn() && uid() == id || isAdmin();
+      allow create, update: if signedIn() && uid() == id
+        && request.resource.data.keys().hasOnly(['name','phone','email','createdAt'])
+        && request.resource.data.name is string && request.resource.data.name.size() <= 80
+        && request.resource.data.phone is string && request.resource.data.phone.size() <= 15;
+      allow delete: if signedIn() && uid() == id;
+    }
+
+    function isPublic(d) { return d.status in ['live','reserved','sold']; }
+
+    match /listings/{id} {
+      function validListing(d) {
+        return d.keys().hasOnly(['ownerUid','title','type','price','area','areaUnit','locality','description',
+              'docType','road','water','power','status','verified','commissionPct','thumb','photoCount',
+              'createdAt','updatedAt','note'])
+          && d.title is string && d.title.size() > 0 && d.title.size() <= 100
+          && d.type in ['Land','House','Shop','Building','Farm']
+          && d.price is int && d.price > 0 && d.price <= 10000000000
+          && d.area is number && d.area > 0
+          && d.areaUnit is string && d.areaUnit.size() <= 20
+          && d.locality is string && d.locality.size() <= 80
+          && d.description is string && d.description.size() <= 2000
+          && d.docType is string && d.docType.size() <= 60
+          && (d.thumb == null || d.thumb.size() <= 60000)
+          && d.photoCount is int && d.photoCount >= 0 && d.photoCount <= 5;
+      }
+      function noPhone(d) {
+        return !d.title.matches('(?s).*[0-9]{10}.*') && !d.description.matches('(?s).*[0-9]{10}.*');
+      }
+      function ownerEdit() {
+        let d = request.resource.data;
+        return resource.data.status in ['pending','live','rejected','withdrawn']
+          && d.status == 'pending' && d.verified == false && d.note == ''
+          && d.ownerUid == resource.data.ownerUid && d.createdAt == resource.data.createdAt
+          && d.commissionPct == get(officePath()).data.commissionPct
+          && validListing(d) && noPhone(d);
+      }
+      function ownerWithdraw() {
+        return resource.data.status in ['pending','live','rejected']
+          && request.resource.data.status == 'withdrawn'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','updatedAt']);
+      }
+
+      allow read: if isPublic(resource.data) || signedIn() && resource.data.ownerUid == uid() || isAdmin();
+      allow create: if signedIn() && hasProfile()
+        && request.resource.data.ownerUid == uid()
+        && request.resource.data.status == 'pending'
+        && request.resource.data.verified == false
+        && request.resource.data.note == ''
+        && request.resource.data.commissionPct == get(officePath()).data.commissionPct
+        && validListing(request.resource.data) && noPhone(request.resource.data);
+      allow update: if isAdmin() && request.resource.data.ownerUid == resource.data.ownerUid
+        || signedIn() && resource.data.ownerUid == uid() && (ownerEdit() || ownerWithdraw());
+      allow delete: if isAdmin();
+
+      function parent() { return get(/databases/$(db)/documents/listings/$(id)).data; }
+      function parentAfter() { return getAfter(/databases/$(db)/documents/listings/$(id)).data; }
+
+      match /photos/{n} {
+        allow read: if isPublic(parent()) || signedIn() && parent().ownerUid == uid() || isAdmin();
+        allow create, update: if signedIn() && n in ['0','1','2','3','4']
+          && parentAfter().ownerUid == uid() && parentAfter().status == 'pending'
+          && request.resource.data.keys().hasOnly(['data'])
+          && request.resource.data.data is bytes && request.resource.data.data.size() <= 400000;
+        allow delete: if isAdmin()
+          || signedIn() && parentAfter().ownerUid == uid() && parentAfter().status == 'pending';
+      }
+
+      // Seller's phone, papers and directions: never visible to buyers.
+      match /private/contact {
+        allow read: if signedIn() && parent().ownerUid == uid() || isAdmin();
+        allow create, update: if signedIn() && parentAfter().ownerUid == uid() && parentAfter().status == 'pending'
+          && request.resource.data.keys().hasOnly(['ownerName','ownerPhone','docNumber','directions'])
+          && request.resource.data.docNumber.size() <= 100 && request.resource.data.directions.size() <= 500;
+        allow delete: if isAdmin();
+      }
+    }
+
+    match /deals/{id} {
+      function isParty(d) { return signedIn() && (d.buyerUid == uid() || d.sellerUid == uid()); }
+      allow read: if isParty(resource.data) || isAdmin();
+      allow create: if signedIn() && hasProfile() && validNewDeal(request.resource.data);
+      function validNewDeal(d) {
+        let l = get(/databases/$(db)/documents/listings/$(d.listingId)).data;
+        return id == d.listingId + '_' + uid()
+          && d.keys().hasOnly(['listingId','listingTitle','askPrice','buyerUid','sellerUid','status','offer',
+                'lastText','lastAt','lastBy','createdAt','finalPrice','commission','commissionPaid','commissionPct'])
+          && d.buyerUid == uid() && d.sellerUid == l.ownerUid && d.sellerUid != uid()
+          && l.status == 'live' && d.listingTitle == l.title && d.askPrice == l.price
+          && d.commissionPct == l.commissionPct
+          && d.status == 'open' && d.finalPrice == 0 && d.commission == 0 && d.commissionPaid == false
+          && d.offer is int && d.offer >= 0 && d.lastText.size() <= 200;
+      }
+      allow update: if isAdmin()
+        || isParty(resource.data) && !(resource.data.status in ['closed','cancelled'])
+           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['lastText','lastAt','lastBy','offer'])
+           && request.resource.data.lastText.size() <= 200 && request.resource.data.lastBy == uid()
+           && (request.resource.data.offer == resource.data.offer
+               || resource.data.buyerUid == uid() && request.resource.data.offer is int && request.resource.data.offer > 0);
+
+      match /messages/{m} {
+        function deal() { return getAfter(/databases/$(db)/documents/deals/$(id)).data; }
+        allow read: if isParty(get(/databases/$(db)/documents/deals/$(id)).data) || isAdmin();
+        allow create: if signedIn()
+          && request.resource.data.keys().hasOnly(['fromUid','role','text','at'])
+          && request.resource.data.fromUid == uid()
+          && request.resource.data.text is string && request.resource.data.text.size() > 0
+          && request.resource.data.text.size() <= 1000
+          && (isAdmin() && request.resource.data.role == 'office'
+              || !(deal().status in ['closed','cancelled'])
+                 && !request.resource.data.text.matches('(?s).*[0-9]{10}.*')
+                 && (deal().buyerUid == uid() && request.resource.data.role == 'buyer'
+                     || deal().sellerUid == uid() && request.resource.data.role == 'seller'));
+      }
+    }
+  }
+}
